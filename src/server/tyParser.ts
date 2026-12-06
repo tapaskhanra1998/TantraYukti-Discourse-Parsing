@@ -1,6 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type { NuclearityPattern, TantraYuktiTag } from '../shared/types.ts';
+
+const MODULE_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 const DEFAULT_NUCLEARITY_MAP: Record<number, NuclearityPattern> = {
   1: 'S-N',  // atītāvekṣaṇa (past ref context -> current statement)
@@ -54,16 +57,14 @@ function cleanLine(line: string): string {
 export function loadTantraYuktiTags(): TantraYuktiTag[] {
   if (cachedTags) return cachedTags;
 
-  const filePath = path.join(
-    process.cwd(),
-    'public',
-    'assets',
-    'aistudio',
-    'TYs_with_details_a7394da4.txt',
-  );
+  const candidates = [
+    path.join(process.cwd(), 'public', 'assets', 'aistudio', 'TYs_with_details_a7394da4.txt'),
+    path.resolve(MODULE_DIR, '..', '..', 'public', 'assets', 'aistudio', 'TYs_with_details_a7394da4.txt'),
+  ];
+  const filePath = candidates.find((p) => fs.existsSync(p));
 
-  if (!fs.existsSync(filePath)) {
-    throw new Error(`TantraYukti details file not found at ${filePath}`);
+  if (!filePath) {
+    throw new Error(`TantraYukti details file not found at ${candidates.join(' or ')}`);
   }
 
   const raw = fs.readFileSync(filePath, 'utf-8').replace(/\r\n/g, '\n');

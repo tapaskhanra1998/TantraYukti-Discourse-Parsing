@@ -11,7 +11,7 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = process.env.HOST || '0.0.0.0';
+const HOST = '0.0.0.0';
 
 app.use(express.json({ limit: '2mb' }));
 
@@ -91,19 +91,50 @@ app.post('/api/assistant', async (req: Request, res: Response) => {
   }
 });
 
-async function startServer() {
-  const distDir = path.join(__dirname, 'dist');
-  const distIndex = path.join(distDir, 'index.html');
-  const hasBuiltClient = fs.existsSync(distIndex);
+function resolveDistDir(): string {
+  const candidates = [
+    path.join(__dirname, 'dist'),
+    path.join(process.cwd(), 'dist'),
+  ];
+  for (const dir of candidates) {
+    if (fs.existsSync(path.join(dir, 'index.html'))) {
+      return dir;
+    }
+  }
+  return candidates[0];
+}
 
+function mountStaticFallback(distDir: string) {
+  const distIndex = path.join(distDir, 'index.html');
+  app.use(express.static(distDir));
+  app.use((req: Request, res: Response, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') {
+      next();
+      return;
+    }
+    if (fs.existsSync(distIndex)) {
+      res.sendFile(distIndex);
+    } else {
+      res.status(503).send('Application bundle is not built. Run npm run build.');
+    }
+  });
+}
+
+async function startServer() {
+  const distDir = resolveDistDir();
+  const hasBuiltClient = fs.existsSync(path.join(distDir, 'index.html'));
+
+  const kService = process.env.K_SERVICE || '';
+  const isCloudRunProd = Boolean(kService) && !kService.startsWith('ais-dev-');
   const isExplicitStart = process.env.npm_lifecycle_event === 'start';
   const isProdEnv = process.env.NODE_ENV === 'production';
-  const isDevLifecycle =
-    process.env.npm_lifecycle_event === 'dev' ||
-    process.env.NODE_ENV === 'development';
+  const isExplicitDev = process.env.npm_lifecycle_event === 'dev';
 
   const shouldUseViteDev =
-    !isExplicitStart && !isProdEnv && (isDevLifecycle || !hasBuiltClient);
+    !isCloudRunProd &&
+    !isExplicitStart &&
+    !isProdEnv &&
+    (isExplicitDev || (process.env.NODE_ENV === 'development' && !hasBuiltClient));
 
   if (shouldUseViteDev) {
     try {
@@ -114,25 +145,11 @@ async function startServer() {
       });
       app.use(vite.middlewares);
     } catch (err) {
-      if (hasBuiltClient) {
-        console.warn('Vite dev middleware unavailable, serving built dist:', err);
-        app.use(express.static(distDir));
-        app.get('*', (_req: Request, res: Response) => {
-          res.sendFile(distIndex);
-        });
-      } else {
-        throw err;
-      }
+      console.warn('Vite dev middleware unavailable, falling back to static dist:', err);
+      mountStaticFallback(distDir);
     }
   } else {
-    app.use(express.static(distDir));
-    app.get('*', (_req: Request, res: Response) => {
-      if (fs.existsSync(distIndex)) {
-        res.sendFile(distIndex);
-      } else {
-        res.status(404).send('Build output not found. Run npm run build.');
-      }
-    });
+    mountStaticFallback(distDir);
   }
 
   app.listen(PORT, HOST, () => {

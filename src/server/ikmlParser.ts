@@ -1,11 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type {
   CorpusMeta,
   CorpusSentence,
   SambandhaLink,
   TagCount,
 } from '../shared/types.ts';
+
+const MODULE_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 interface ParsedCorpus {
   meta: CorpusMeta;
@@ -36,17 +39,24 @@ function countMapToSortedArray(map: Map<string, number>): TagCount[] {
 }
 
 function discoverIkmlFiles(): string[] {
-  const dirs = [
-    path.join(process.cwd(), 'public', 'assets', 'aistudio'),
-    path.join(process.cwd(), 'data', 'corpora'),
-  ];
+  const dirs = Array.from(
+    new Set([
+      path.join(process.cwd(), 'public', 'assets', 'aistudio'),
+      path.join(process.cwd(), 'data', 'corpora'),
+      path.resolve(MODULE_DIR, '..', '..', 'public', 'assets', 'aistudio'),
+      path.resolve(MODULE_DIR, '..', '..', 'data', 'corpora'),
+    ]),
+  );
   const files: string[] = [];
+  const seenFiles = new Set<string>();
 
   for (const dir of dirs) {
     if (!fs.existsSync(dir)) continue;
     for (const entry of fs.readdirSync(dir)) {
       if (!entry.endsWith('.txt') && !entry.endsWith('.ikml')) continue;
-      const fullPath = path.join(dir, entry);
+      const fullPath = path.resolve(dir, entry);
+      if (seenFiles.has(fullPath)) continue;
+      seenFiles.add(fullPath);
       if (!fs.statSync(fullPath).isFile()) continue;
       // Inspect first 1KB to confirm IKML [grantha] / [va id= format
       const fd = fs.openSync(fullPath, 'r');

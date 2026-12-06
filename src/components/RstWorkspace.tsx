@@ -1,6 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
 import {
-  BookOpen,
   Check,
   Copy,
   Download,
@@ -58,11 +57,6 @@ interface RstWorkspaceProps {
   tree: RstTree;
   onTreeChange: (nextTree: RstTree) => void;
   onAddTag: (newTag: Omit<TantraYuktiTag, 'id' | 'number'>) => TantraYuktiTag;
-  onOpenAssistant: (payload: {
-    text: string;
-    selectedEduText?: string;
-    activeTags?: string[];
-  }) => void;
 }
 
 export function RstWorkspace({
@@ -70,7 +64,6 @@ export function RstWorkspace({
   tree,
   onTreeChange,
   onAddTag,
-  onOpenAssistant,
 }: RstWorkspaceProps) {
   const [inputText, setInputText] = useState(
     tree.edus.map((e) => e.text).join(' '),
@@ -546,22 +539,6 @@ export function RstWorkspace({
               Add EDU
             </button>
           </div>
-
-          <button
-            type="button"
-            onClick={() =>
-              onOpenAssistant({
-                text: inputText || tree.edus.map((e) => e.text).join(' '),
-                activeTags: tree.edus
-                  .map((e) => e.vakyaTagLabel)
-                  .filter((l) => l && l !== 'Unassigned'),
-              })
-            }
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-indigo-700 bg-indigo-50 hover:bg-indigo-100 rounded-md transition-colors cursor-pointer whitespace-nowrap"
-          >
-            <BookOpen className="w-3.5 h-3.5" />
-            Translate Passage
-          </button>
         </div>
 
         {parseError && (
@@ -723,36 +700,17 @@ export function RstWorkspace({
             </div>
           ) : (
             <>
-              <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
-                <div>
-                  <h3 className="text-sm font-semibold text-slate-900">
-                    {selectedNode.type === 'edu'
-                      ? `EDU ${selectedNode.spanStart} Inspector`
-                      : `Relation Span [${selectedNode.spanStart}–${selectedNode.spanEnd}]`}
-                  </h3>
-                  <p className="text-xs text-slate-500 mt-0.5">
-                    {selectedNode.type === 'edu'
-                      ? 'Elementary Discourse Unit (Vākya)'
-                      : 'Tantra-Parser Relation Node'}
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    onOpenAssistant({
-                      text: spanText,
-                      selectedEduText: spanText,
-                      activeTags: selectedNode.relationLabel
-                        ? [selectedNode.relationLabel]
-                        : undefined,
-                    })
-                  }
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-indigo-700 bg-indigo-50 hover:bg-indigo-100 rounded-md transition-colors cursor-pointer whitespace-nowrap shrink-0"
-                >
-                  <BookOpen className="w-3.5 h-3.5" />
-                  Translate Span
-                </button>
+              <div className="pb-3 border-b border-slate-100">
+                <h3 className="text-sm font-semibold text-slate-900">
+                  {selectedNode.type === 'edu'
+                    ? `EDU ${selectedNode.spanStart} Inspector`
+                    : `Relation Span [${selectedNode.spanStart}–${selectedNode.spanEnd}]`}
+                </h3>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  {selectedNode.type === 'edu'
+                    ? 'Elementary Discourse Unit (Vākya)'
+                    : 'Tantra-Parser Relation Node'}
+                </p>
               </div>
 
               {/* Span Text */}

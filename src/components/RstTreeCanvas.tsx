@@ -1,6 +1,7 @@
-import { useMemo } from 'react';
-import { Link2, Unlink } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { ImageDown, Link2, Unlink } from 'lucide-react';
 import type { RstNode, RstTree } from '../shared/types.ts';
+import { downloadRstTreePng, downloadRstTreeSvg } from '../utils/treeExport.ts';
 
 interface RstTreeCanvasProps {
   tree: RstTree;
@@ -32,6 +33,8 @@ export function RstTreeCanvas({
   onToggleLinkRoot,
   onUnlinkNode,
 }: RstTreeCanvasProps) {
+  const [exportingPng, setExportingPng] = useState(false);
+
   const layout = useMemo(() => {
     const positions: Record<string, PositionedNode> = {};
 
@@ -93,6 +96,15 @@ export function RstTreeCanvas({
 
   const hasUnlinkedRoots = tree.rootIds.length > 1;
 
+  const handleDownloadPng = async () => {
+    setExportingPng(true);
+    try {
+      await downloadRstTreePng(tree);
+    } finally {
+      setExportingPng(false);
+    }
+  };
+
   return (
     <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
       {/* Tree Canvas Header */}
@@ -108,19 +120,40 @@ export function RstTreeCanvas({
               : `${tree.rootIds.length} unlinked spans`}
           </span>
         </div>
-        <div className="flex items-center gap-4 text-[11px] text-slate-500">
-          <span className="inline-flex items-center gap-1.5">
-            <span className="w-3 h-0.5 bg-indigo-700 inline-block" />
-            Nucleus (N)
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="w-3 h-0.5 bg-amber-600 inline-block" />
-            Satellite → Nucleus (S)
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="w-3 h-0.5 bg-teal-700 inline-block" />
-            Multinuclear (N–N)
-          </span>
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="flex items-center gap-3 text-[11px] text-slate-500">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-3 h-0.5 bg-indigo-700 inline-block" />
+              Nucleus (N)
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-3 h-0.5 bg-amber-600 inline-block" />
+              Satellite → Nucleus (S)
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-3 h-0.5 bg-teal-700 inline-block" />
+              Multinuclear (N–N)
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5 border-l border-slate-200 pl-3">
+            <button
+              type="button"
+              onClick={() => downloadRstTreeSvg(tree)}
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 rounded transition-colors cursor-pointer whitespace-nowrap"
+            >
+              <ImageDown className="w-3.5 h-3.5" />
+              SVG
+            </button>
+            <button
+              type="button"
+              onClick={() => void handleDownloadPng()}
+              disabled={exportingPng}
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 disabled:opacity-50 rounded transition-colors cursor-pointer whitespace-nowrap"
+            >
+              <ImageDown className="w-3.5 h-3.5" />
+              {exportingPng ? 'PNG...' : 'PNG'}
+            </button>
+          </div>
         </div>
       </div>
 

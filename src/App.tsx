@@ -4,8 +4,9 @@ import type { RstTree, TantraYuktiTag } from './shared/types.ts';
 import { RstWorkspace } from './components/RstWorkspace.tsx';
 import { TagsetLexicon } from './components/TagsetLexicon.tsx';
 import { AssistantDrawer } from './components/AssistantDrawer.tsx';
+import { UserGuide } from './components/UserGuide.tsx';
 
-type ActiveTab = 'parser' | 'lexicon';
+type ActiveTab = 'parser' | 'lexicon' | 'guide';
 
 const TAGS_STORAGE_KEY = 'tantrayukti_custom_tagset_v1';
 
@@ -265,6 +266,17 @@ export default function App() {
             >
               Tagset Lexicon
             </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('guide')}
+              className={`py-5 border-b-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                activeTab === 'guide'
+                  ? 'border-indigo-700 text-slate-900'
+                  : 'border-transparent text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              How to Use
+            </button>
           </nav>
 
           <div className="shrink-0">
@@ -278,10 +290,10 @@ export default function App() {
                     .filter((l) => l && l !== 'Unassigned'),
                 })
               }
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-indigo-700 hover:bg-indigo-800 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 ring-2 ring-amber-500/50 shadow-sm rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
-              <BookOpen className="w-3.5 h-3.5" />
-              Sanskrit Assistant
+              <BookOpen className="w-4 h-4" />
+              AI Sanskrit Assistant
             </button>
           </div>
         </div>
@@ -307,7 +319,6 @@ export default function App() {
                 tree={rstTree}
                 onTreeChange={setRstTree}
                 onAddTag={handleAddTag}
-                onOpenAssistant={handleOpenAssistant}
               />
             )}
 
@@ -319,6 +330,8 @@ export default function App() {
                 onResetTags={handleResetTags}
               />
             )}
+
+            {activeTab === 'guide' && <UserGuide />}
           </>
         )}
       </main>
@@ -330,6 +343,13 @@ export default function App() {
         selectedEduText={assistantPayload.selectedEduText}
         activeTags={assistantPayload.activeTags}
       />
+
+      <footer className="border-t border-slate-200 bg-white mt-auto">
+        <div className="max-w-[1440px] mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+          <span>Tantra-Parser · Sanskrit TantraYukti Discourse Workbench</span>
+          <span className="font-medium text-slate-800">Developed by Tapas Khanra</span>
+        </div>
+      </footer>
     </div>
   );
 }
