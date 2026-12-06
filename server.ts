@@ -92,20 +92,43 @@ app.post('/api/assistant', async (req: Request, res: Response) => {
 });
 
 async function startServer() {
-  if (process.env.NODE_ENV !== 'production') {
-    const { createServer: createViteServer } = await import('vite');
-    const vite = await createViteServer({
-      server: { middlewareMode: true },
-      appType: 'spa',
-    });
-    app.use(vite.middlewares);
+  const distDir = path.join(__dirname, 'dist');
+  const distIndex = path.join(distDir, 'index.html');
+  const hasBuiltClient = fs.existsSync(distIndex);
+
+  const isExplicitStart = process.env.npm_lifecycle_event === 'start';
+  const isProdEnv = process.env.NODE_ENV === 'production';
+  const isDevLifecycle =
+    process.env.npm_lifecycle_event === 'dev' ||
+    process.env.NODE_ENV === 'development';
+
+  const shouldUseViteDev =
+    !isExplicitStart && !isProdEnv && (isDevLifecycle || !hasBuiltClient);
+
+  if (shouldUseViteDev) {
+    try {
+      const { createServer: createViteServer } = await import('vite');
+      const vite = await createViteServer({
+        server: { middlewareMode: true, hmr: false },
+        appType: 'spa',
+      });
+      app.use(vite.middlewares);
+    } catch (err) {
+      if (hasBuiltClient) {
+        console.warn('Vite dev middleware unavailable, serving built dist:', err);
+        app.use(express.static(distDir));
+        app.get('*', (_req: Request, res: Response) => {
+          res.sendFile(distIndex);
+        });
+      } else {
+        throw err;
+      }
+    }
   } else {
-    const distDir = path.join(__dirname, 'dist');
     app.use(express.static(distDir));
     app.get('*', (_req: Request, res: Response) => {
-      const indexFile = path.join(distDir, 'index.html');
-      if (fs.existsSync(indexFile)) {
-        res.sendFile(indexFile);
+      if (fs.existsSync(distIndex)) {
+        res.sendFile(distIndex);
       } else {
         res.status(404).send('Build output not found. Run npm run build.');
       }
