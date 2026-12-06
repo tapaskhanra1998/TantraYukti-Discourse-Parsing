@@ -1,22 +1,16 @@
 import { useEffect, useState } from 'react';
 import { BookOpen } from 'lucide-react';
-import type {
-  CorpusSentence,
-  RstTree,
-  TantraYuktiTag,
-} from './shared/types.ts';
-import { buildTreeFromCorpusSentences } from './utils/rstHelpers.ts';
+import type { RstTree, TantraYuktiTag } from './shared/types.ts';
 import { RstWorkspace } from './components/RstWorkspace.tsx';
-import { CorporaBrowser } from './components/CorporaBrowser.tsx';
 import { TagsetLexicon } from './components/TagsetLexicon.tsx';
 import { AssistantDrawer } from './components/AssistantDrawer.tsx';
 
-type ActiveTab = 'parser' | 'corpora' | 'lexicon';
+type ActiveTab = 'parser' | 'lexicon';
 
 const TAGS_STORAGE_KEY = 'tantrayukti_custom_tagset_v1';
 
 const INITIAL_TREE: RstTree = {
-  title: 'Tarkadīpikā: Maṅgala Pūrvapakṣa & Uttarapakṣa',
+  title: 'Maṅgala Pūrvapakṣa & Uttarapakṣa',
   edus: [
     {
       id: 'edu-1',
@@ -147,14 +141,12 @@ export default function App() {
   const [tagsError, setTagsError] = useState<string | null>(null);
 
   const [rstTree, setRstTree] = useState<RstTree>(INITIAL_TREE);
-  const [treeKey, setTreeKey] = useState(0);
 
   const [assistantOpen, setAssistantOpen] = useState(false);
   const [assistantPayload, setAssistantPayload] = useState<{
     text: string;
     selectedEduText?: string;
     activeTags?: string[];
-    corpusContext?: string;
   }>({
     text: INITIAL_TREE.edus.map((e) => e.text).join(' '),
   });
@@ -222,21 +214,10 @@ export default function App() {
     setTags(baseTags);
   };
 
-  const handleLoadCorpusIntoRst = (
-    sentences: CorpusSentence[],
-    title: string,
-  ) => {
-    const tree = buildTreeFromCorpusSentences(sentences, tags, title);
-    setRstTree(tree);
-    setTreeKey((k) => k + 1);
-    setActiveTab('parser');
-  };
-
   const handleOpenAssistant = (payload: {
     text: string;
     selectedEduText?: string;
     activeTags?: string[];
-    corpusContext?: string;
   }) => {
     setAssistantPayload(payload);
     setAssistantOpen(true);
@@ -244,10 +225,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-      {/* Strict 3-Zone Top Bar */}
+      {/* Strict 3-Zone Top Bar (Tagged Corpora kept private server-side) */}
       <header className="sticky top-0 z-30 bg-white border-b border-slate-200">
         <div className="max-w-[1440px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
-          {/* Zone 1: Single-line Brand Wordmark */}
           <a
             href="#top"
             onClick={(e) => {
@@ -259,7 +239,6 @@ export default function App() {
             TantraYukti Studio
           </a>
 
-          {/* Zone 2: Single-line Text Navigation Links */}
           <nav
             aria-label="Primary Workspace Views"
             className="flex items-center gap-6 text-sm font-medium"
@@ -273,18 +252,7 @@ export default function App() {
                   : 'border-transparent text-slate-600 hover:text-slate-900'
               }`}
             >
-              RST Parser
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('corpora')}
-              className={`py-5 border-b-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                activeTab === 'corpora'
-                  ? 'border-indigo-700 text-slate-900'
-                  : 'border-transparent text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Tagged Corpora
+              Tantra-Parser
             </button>
             <button
               type="button"
@@ -299,7 +267,6 @@ export default function App() {
             </button>
           </nav>
 
-          {/* Zone 3: Primary Action */}
           <div className="shrink-0">
             <button
               type="button"
@@ -336,20 +303,10 @@ export default function App() {
           <>
             {activeTab === 'parser' && (
               <RstWorkspace
-                key={treeKey}
                 tags={tags}
                 tree={rstTree}
                 onTreeChange={setRstTree}
                 onAddTag={handleAddTag}
-                onOpenAssistant={handleOpenAssistant}
-              />
-            )}
-
-            {activeTab === 'corpora' && (
-              <CorporaBrowser
-                tags={tags}
-                onAddTag={handleAddTag}
-                onLoadIntoRst={handleLoadCorpusIntoRst}
                 onOpenAssistant={handleOpenAssistant}
               />
             )}
@@ -372,7 +329,6 @@ export default function App() {
         initialText={assistantPayload.text}
         selectedEduText={assistantPayload.selectedEduText}
         activeTags={assistantPayload.activeTags}
-        corpusContext={assistantPayload.corpusContext}
       />
     </div>
   );

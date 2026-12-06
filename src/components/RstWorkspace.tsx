@@ -1,7 +1,10 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import {
   BookOpen,
+  Check,
+  Copy,
   Download,
+  FileUp,
   Link2,
   Loader2,
   Plus,
@@ -29,28 +32,24 @@ import { TagSelector } from './TagSelector.tsx';
 interface PresetExample {
   id: string;
   label: string;
-  source: string;
   text: string;
 }
 
 const PRESET_EXAMPLES: PresetExample[] = [
   {
-    id: 'tarkadeepika-mangala',
-    label: 'Tarkadīpikā: Maṅgala Pūrvapakṣa & Uttarapakṣa',
-    source: 'Tarkadīpikā (v-5 to v-11)',
+    id: 'mangala-debate',
+    label: 'Maṅgala Vāda (Objection & Reply)',
     text: 'ननु मङ्गलस्य समाप्तिसाधनत्वं नास्ति । मङ्गले कृतेऽपि किरणवल्यादौ समाप्त्यदर्शनात्, मङ्गलाभावेऽपि कादम्बर्यादौ समाप्तिदर्शनाच्च अन्वयव्यतिरेकाभ्यां व्यभिचारादिति चेत् न । किरणावल्यादौ विघ्नबाहुल्यात्समाप्त्यभावः । कादम्बर्यादौ ग्रन्थाद्वहिरेव मङ्गलं कृतमतो न व्यभिचारः ।',
   },
   {
-    id: 'mahabhashya-opening',
-    label: 'Mahābhāṣyam: Śabdānuśāsana Opening',
-    source: 'Vyākaraṇa-Mahābhāṣyam (v-1 to v-5)',
+    id: 'sabdanusasana',
+    label: 'Śabdānuśāsana (Topic, Definition & Doubt)',
     text: 'अथ शब्दानुशासनम् । अथेत्ययं शब्दोऽधिकारार्थः प्रयुज्यते । शब्दानुशासनं नाम शास्त्रमधिकृतं वेदितव्यम् । केषां शब्दानाम्? लौकिकानां वैदिकानां च ।',
   },
   {
-    id: 'kasika-apavarga',
-    label: 'Kāśikā: Sūtra Rule, Apavarga & Hetvartha',
-    source: 'TantraYukti Classical Example (1.1.4 / Apadeśa)',
-    text: 'धात्वेकदेशो धातुः, तस्य लोपो यस्मिन्नार्धधातुके, तदार्धधातुकं धातुलोपम् । तत्र ये गुणवृद्धी प्राप्नुतस्ते न भवतः । न धातुलोप आर्धधातुके इति सार्वधातुकसंज्ञाया अपवादोऽयम् ।',
+    id: 'nyaya-hetu',
+    label: 'Nyāya Inference (Thesis, Reason & Example)',
+    text: 'पर्वतो वह्निमान् । धूमवत्त्वात् । यो यो धूमवान् स स वह्निमान् यथा महानसः । तथा चायम् । तस्मात् तथा ।',
   },
 ];
 
@@ -89,6 +88,9 @@ export function RstWorkspace({
   const [isParsing, setIsParsing] = useState(false);
   const [parseError, setParseError] = useState<string | null>(null);
   const [history, setHistory] = useState<RstTree[]>([]);
+  const [copiedOutput, setCopiedOutput] = useState(false);
+
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const commitTree = (next: RstTree) => {
     setHistory((prev) => [...prev.slice(-14), tree]);
@@ -146,7 +148,7 @@ export function RstWorkspace({
       : inputText.trim();
 
     if (!textToParse) {
-      setParseError('Enter Sanskrit text to parse.');
+      setParseError('Enter untagged Sanskrit text to parse.');
       return;
     }
 
@@ -173,10 +175,31 @@ export function RstWorkspace({
       setSelectedLinkRoots([]);
       setSelectedNodeId(data.tree.rootIds[0] ?? 'node-edu-1');
     } catch (err) {
-      setParseError(err instanceof Error ? err.message : 'RST parsing failed');
+      setParseError(err instanceof Error ? err.message : 'Tantra-Parser failed');
     } finally {
       setIsParsing(false);
     }
+  };
+
+  const handleUploadUntaggedFile = async (
+    e: React.ChangeEvent<HTMLInputElement>,
+  ) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    const cleaned = text.trim();
+    if (cleaned) {
+      setInputText(cleaned);
+      const segments = segmentSanskritText(cleaned);
+      const nextTree = createTreeFromEdus(
+        segments.map((seg) => ({ text: seg })),
+        file.name,
+      );
+      commitTree(nextTree);
+      setSelectedNodeId('node-edu-1');
+      setSelectedLinkRoots([]);
+    }
+    e.target.value = '';
   };
 
   const handleLoadPreset = (preset: PresetExample) => {
@@ -373,6 +396,12 @@ export function RstWorkspace({
     URL.revokeObjectURL(url);
   };
 
+  const handleCopyTaggedIkml = async () => {
+    await navigator.clipboard.writeText(exportTreeToIkml(tree));
+    setCopiedOutput(true);
+    setTimeout(() => setCopiedOutput(false), 1500);
+  };
+
   const spanText = selectedNode
     ? tree.edus
         .filter(
@@ -383,14 +412,22 @@ export function RstWorkspace({
         .join(' ')
     : '';
 
+  const relationNodes = useMemo(
+    () =>
+      Object.values(tree.nodes)
+        .filter((n) => n.type === 'relation')
+        .sort((a, b) => a.spanStart - b.spanStart),
+    [tree.nodes],
+  );
+
   return (
     <div className="space-y-5">
-      {/* Input & Discourse Control Panel */}
+      {/* Untagged Input & Discourse Control Panel */}
       <section className="bg-white border border-slate-200 rounded-lg p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
             <label htmlFor="preset-select" className="text-xs font-medium text-slate-600">
-              Load Example:
+              Sample Untagged Input:
             </label>
             <select
               id="preset-select"
@@ -402,7 +439,7 @@ export function RstWorkspace({
               className="px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-md text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             >
               <option value="" disabled>
-                Choose a classical Sanskrit passage...
+                Choose an untagged Sanskrit passage...
               </option>
               {PRESET_EXAMPLES.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -410,6 +447,22 @@ export function RstWorkspace({
                 </option>
               ))}
             </select>
+
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept=".txt,.text"
+              onChange={(e) => void handleUploadUntaggedFile(e)}
+              className="hidden"
+            />
+            <button
+              type="button"
+              onClick={() => fileInputRef.current?.click()}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 rounded-md transition-colors cursor-pointer whitespace-nowrap"
+            >
+              <FileUp className="w-3.5 h-3.5" />
+              Upload .txt
+            </button>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -445,7 +498,7 @@ export function RstWorkspace({
           rows={3}
           value={inputText}
           onChange={(e) => setInputText(e.target.value)}
-          placeholder="Enter or paste Sanskrit sentences for RST-style TantraYukti discourse parsing..."
+          placeholder="Paste any untagged Sanskrit sentences here to produce TantraYukti tags and a Tantra-Parser discourse tree..."
           className="w-full px-3.5 py-2.5 text-base sanskrit-text bg-slate-50/70 border border-slate-200 rounded-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
         />
 
@@ -462,7 +515,7 @@ export function RstWorkspace({
               ) : (
                 <Sparkles className="w-3.5 h-3.5" />
               )}
-              {isParsing ? 'Parsing Discourse...' : 'Auto-Parse RST'}
+              {isParsing ? 'Parsing & Tagging...' : 'Parse & Tag Discourse'}
             </button>
 
             <button
@@ -481,7 +534,7 @@ export function RstWorkspace({
               disabled={isParsing || tree.edus.length === 0}
               className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 disabled:opacity-50 rounded-md transition-colors cursor-pointer whitespace-nowrap"
             >
-              Auto-Link Current EDUs
+              Tag &amp; Link Current EDUs
             </button>
 
             <button
@@ -522,7 +575,7 @@ export function RstWorkspace({
       {tree.rootIds.length > 1 && (
         <section className="bg-white border border-indigo-200 rounded-lg px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="text-xs text-slate-700">
-            <span className="font-semibold text-indigo-800">Manual RST Linking:</span>{' '}
+            <span className="font-semibold text-indigo-800">Manual Tantra-Parser Linking:</span>{' '}
             Click the <Link2 className="w-3.5 h-3.5 inline mx-0.5 text-indigo-700" /> button on any two adjacent top-level spans below to connect them.
             {selectedLinkRoots.length === 2 && !canLinkSelected && (
               <span className="text-rose-700 font-medium ml-2">
@@ -571,9 +624,9 @@ export function RstWorkspace({
         </section>
       )}
 
-      {/* Main Split: Tree Canvas + Inspector */}
+      {/* Main Split: Tree Canvas + Tagged Output Table (left) and Inspector (right) */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
-        <div className="xl:col-span-8 space-y-4 min-w-0">
+        <div className="xl:col-span-8 space-y-5 min-w-0">
           <RstTreeCanvas
             tree={tree}
             selectedNodeId={selectedNodeId}
@@ -585,13 +638,88 @@ export function RstWorkspace({
             onToggleLinkRoot={handleToggleLinkRoot}
             onUnlinkNode={handleUnlinkNode}
           />
+
+          {/* Structured Tagged Output Table */}
+          <section className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+            <div className="flex items-center justify-between gap-3 px-4 py-2.5 border-b border-slate-200 bg-slate-50/70">
+              <div className="text-xs font-semibold text-slate-900">
+                Tagged Discourse Output
+                <span className="font-normal text-slate-500 ml-2 tabular-nums">
+                  {tree.edus.length} EDUs · {relationNodes.length} Tantra-Parser relations
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => void handleCopyTaggedIkml()}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 rounded cursor-pointer"
+              >
+                {copiedOutput ? (
+                  <>
+                    <Check className="w-3.5 h-3.5 text-emerald-600" />
+                    Copied IKML
+                  </>
+                ) : (
+                  <>
+                    <Copy className="w-3.5 h-3.5" />
+                    Copy Tagged IKML
+                  </>
+                )}
+              </button>
+            </div>
+
+            <div className="divide-y divide-slate-100">
+              {tree.edus.map((edu) => {
+                const leafId = `node-edu-${edu.index}`;
+                const leafNode = tree.nodes[leafId];
+                const tagLabel =
+                  leafNode?.relationLabel || edu.vakyaTagLabel || 'Unassigned';
+                const isSelected = selectedNodeId === leafId;
+                return (
+                  <div
+                    key={edu.id}
+                    onClick={() => setSelectedNodeId(leafId)}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setSelectedNodeId(leafId);
+                      }
+                    }}
+                    className={`px-4 py-3 flex flex-col sm:flex-row sm:items-baseline justify-between gap-3 transition-colors cursor-pointer ${
+                      isSelected ? 'bg-indigo-50/60' : 'hover:bg-slate-50/70'
+                    }`}
+                  >
+                    <div className="min-w-0 flex-1">
+                      <span className="font-mono text-xs text-slate-500 mr-2 tabular-nums">
+                        EDU {edu.index}
+                      </span>
+                      <span className="sanskrit-text text-sm text-slate-900">
+                        {edu.text}
+                      </span>
+                    </div>
+                    <div className="shrink-0 text-xs text-right">
+                      <span className="font-semibold text-indigo-800">
+                        {tagLabel}
+                      </span>
+                      {edu.markersDetected.length > 0 && (
+                        <span className="text-slate-400 ml-2">
+                          · {edu.markersDetected.join(', ')}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
         </div>
 
         {/* Inspector & Tag Editor Sidebar */}
         <aside className="xl:col-span-4 bg-white border border-slate-200 rounded-lg p-4 space-y-4">
           {!selectedNode ? (
             <div className="py-8 text-center text-xs text-slate-500">
-              Select any EDU or RST relation node in the tree to inspect or edit its tags.
+              Select any EDU or Tantra-Parser relation node in the tree to inspect or edit its tags.
             </div>
           ) : (
             <>
@@ -605,7 +733,7 @@ export function RstWorkspace({
                   <p className="text-xs text-slate-500 mt-0.5">
                     {selectedNode.type === 'edu'
                       ? 'Elementary Discourse Unit (Vākya)'
-                      : 'RST Discourse Relation Node'}
+                      : 'Tantra-Parser Relation Node'}
                   </p>
                 </div>
 
@@ -687,7 +815,7 @@ export function RstWorkspace({
                   >
                     {showTagSelector && tagSelectorTarget === 'node'
                       ? 'Hide Picker'
-                      : 'Change / Add Tag'}
+                      : 'Select / Add Tag'}
                   </button>
                 </div>
 
@@ -727,7 +855,7 @@ export function RstWorkspace({
                   title={
                     tagSelectorTarget === 'link'
                       ? 'Select Relation Tag for Span Link'
-                      : 'Assign TantraYukti Tag'
+                      : 'Select or Create TantraYukti Tag'
                   }
                 />
               )}
@@ -736,7 +864,7 @@ export function RstWorkspace({
               {selectedNode.type === 'relation' && (
                 <div className="space-y-1.5">
                   <span className="text-xs font-medium text-slate-600">
-                    RST Nuclearity
+                    Nuclearity
                   </span>
                   <div className="grid grid-cols-3 gap-1.5">
                     {(['N-S', 'S-N', 'N-N'] as const).map((nuc) => (

@@ -7,6 +7,7 @@ import type {
   RstTree,
   TantraYuktiTag,
 } from '../shared/types.ts';
+import { retrieveCorpusExemplars } from './ikmlParser.ts';
 
 function getAiClient(): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY;
@@ -79,7 +80,6 @@ function buildValidatedRstTree(
   });
 
   const nodes: Record<string, RstNode> = {};
-  // Track active root node covering each span
   const activeRoots: RstNode[] = edus.map((edu) => {
     const node: RstNode = {
       id: `node-edu-${edu.index}`,
@@ -97,7 +97,6 @@ function buildValidatedRstTree(
 
   let relCounter = 1;
 
-  // Apply valid contiguous merges from model output
   const sortedMerges = [...(raw.merges || [])].sort(
     (a, b) => a.rightEnd - a.leftStart - (b.rightEnd - b.leftStart),
   );
@@ -140,7 +139,6 @@ function buildValidatedRstTree(
     }
   }
 
-  // If multiple roots remain (e.g., model omitted a top merge), connect left-to-right gracefully
   while (activeRoots.length > 1) {
     const leftNode = activeRoots[0];
     const rightNode = activeRoots[1];
@@ -150,7 +148,7 @@ function buildValidatedRstTree(
       spanStart: leftNode.spanStart,
       spanEnd: rightNode.spanEnd,
       relationTagId: 'ty-36',
-      relationLabel: 'समुच्चय (Collection / Discourse link)',
+      relationLabel: 'समुच्चय (Collection, combination, multitude)',
       nuclearity: 'N-N',
       leftRole: 'N',
       rightRole: 'N',
@@ -184,29 +182,53 @@ export async function parseSanskritRst(
     )
     .join('\n');
 
+  // Retrieve private few-shot exemplars from server-side tagged corpora
+  const exemplars = retrieveCorpusExemplars(text, 5);
+  const exemplarSection =
+    exemplars.length > 0
+      ? `\nReference Annotated Discourse Patterns (from internal TantraYukti corpora):\n${exemplars
+          .map((ex, i) => {
+            const lines = ex.sentences
+              .map((s) => {
+                const tagStr = s.tantrayuktiTags.join(', ') || 'untagged';
+                const smbStr = s.sambandhaLinks
+                  .map(
+                    (l) =>
+                      `[link: ${l.relation}${l.srcPhrase ? ` (${l.srcPhrase} -> ${l.targetPhrase})` : ''}]`,
+                  )
+                  .join(' ');
+                return `  - "${s.text}" => [${tagStr}] ${smbStr}`;
+              })
+              .join('\n');
+            return `Pattern ${i + 1}:\n${lines}`;
+          })
+          .join('\n')}`
+      : '';
+
   const edusInstruction =
     existingEdus && existingEdus.length > 0
       ? `Use these EXACT pre-segmented EDUs (${existingEdus.length} units) in order without merging or splitting them:\n${existingEdus
           .map((e, i) => `EDU ${i + 1}: ${e}`)
           .join('\n')}`
-      : `Segment the Sanskrit passage into Elementary Discourse Units (EDUs / vākyas / clauses). Typically split on danda (। / ॥), semicolons, or clear subordinate/main clause boundaries (e.g., यदि...तर्हि, ननु...चेत् न, तस्मात्..., इति...).`;
+      : `Segment the untagged Sanskrit passage into Elementary Discourse Units (EDUs / vākyas / clauses). Typically split on danda (। / ॥), semicolons, or clear subordinate/main clause boundaries (e.g., यदि...तर्हि, ननु...चेत् न, तस्मात्..., इति...).`;
 
-  const prompt = `Perform Rhetorical Structure Theory (RST) discourse parsing on the following Sanskrit text using TantraYukti discourse relations.
+  const prompt = `Perform Rhetorical Structure Theory (RST) discourse parsing on the following untagged Sanskrit input using the TantraYukti tagset and reference corpus patterns.
 
 TantraYukti Tagset Reference:
 ${tagReference}
+${exemplarSection}
 
 ${edusInstruction}
 
 Instructions:
-1. Produce numbered EDUs (1..N). For each EDU, assign the best-fitting vākya-level TantraYukti tag, any Sanskrit discourse markers detected, and a brief note (meaning/role).
+1. Produce numbered EDUs (1..N). For each EDU, assign the most accurate vākya-level TantraYukti tag, any Sanskrit discourse markers detected, and a brief gloss/role note.
 2. Construct a projective binary RST tree combining adjacent spans bottom-up until all EDUs 1..N form a single root span.
    - Each merge step combines adjacent span [leftStart..leftEnd] and [rightStart..rightEnd] where rightStart = leftEnd + 1.
    - Set nuclearity: "N-S" (left is Nucleus, right is Satellite), "S-N" (left is Satellite, right is Nucleus, e.g. pūrvapakṣa before uttarapakṣa, or adhikaraṇa before body), or "N-N" (Multinuclear, e.g. samuccaya or vikalpa).
-   - Pick the relationTag from the TantraYukti list above (format: "<Sanskrit> (<English>)").
-   - Give a concise scholarly rationale explaining the Sanskrit discourse link.
+   - Pick relationTag from the TantraYukti tagset above (format: "<Sanskrit> (<English>)").
+   - Provide a concise scholarly rationale explaining the Sanskrit discourse relation.
 
-Sanskrit Input:
+Untagged Sanskrit Input:
 ${text}`;
 
   const response = await ai.models.generateContent({
@@ -214,7 +236,7 @@ ${text}`;
     contents: prompt,
     config: {
       systemInstruction:
-        'You are an expert scholar of Sanskrit computational linguistics, Nyāya-Śāstra, Vyākaraṇa, and Rhetorical Structure Theory (RST) using TantraYukti discourse relations. Always output accurate, strictly valid JSON matching the schema.',
+        'You are an expert scholar of Sanskrit computational linguistics, Nyāya-Śāstra, Vyākaraṇa, and Rhetorical Structure Theory (RST) using TantraYukti discourse relations. Generalize from the provided reference patterns to accurately tag and parse unseen Sanskrit sentences. Always output strictly valid JSON matching the schema.',
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.OBJECT,
@@ -316,8 +338,7 @@ export async function askSanskritAssistant(
 Primary Sanskrit Passage:
 ${req.text}
 ${req.selectedEduText ? `\nFocused Span / EDU:\n${req.selectedEduText}` : ''}
-${req.activeTags && req.activeTags.length > 0 ? `\nCurrently Applied Tags: ${req.activeTags.join(', ')}` : ''}
-${req.corpusContext ? `\nCorpus Context: ${req.corpusContext}` : ''}`;
+${req.activeTags && req.activeTags.length > 0 ? `\nCurrently Applied Tags: ${req.activeTags.join(', ')}` : ''}`;
 
   const response = await ai.models.generateContent({
     model: 'gemini-4-hydrogen',

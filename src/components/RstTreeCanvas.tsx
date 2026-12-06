@@ -98,7 +98,7 @@ export function RstTreeCanvas({
       {/* Tree Canvas Header */}
       <div className="flex flex-wrap items-center justify-between gap-4 px-4 py-2.5 border-b border-slate-200 bg-slate-50/70 text-xs text-slate-600">
         <div className="flex items-center gap-3">
-          <span className="font-semibold text-slate-900">RST Discourse Tree</span>
+          <span className="font-semibold text-slate-900">Tantra-Parser Tree</span>
           <span aria-hidden="true">·</span>
           <span className="tabular-nums">{tree.edus.length} EDUs</span>
           <span aria-hidden="true">·</span>

@@ -3,7 +3,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadTantraYuktiTags } from './src/server/tyParser.ts';
-import { getAllCorporaMeta, queryCorpusSentences } from './src/server/ikmlParser.ts';
 import { askSanskritAssistant, parseSanskritRst } from './src/server/geminiService.ts';
 import type { AssistantRequest, TantraYuktiTag } from './src/shared/types.ts';
 
@@ -21,7 +20,7 @@ app.get('/api/health', (_req: Request, res: Response) => {
   res.json({ ok: true });
 });
 
-// TantraYukti tagset with full details from uploaded file
+// Public TantraYukti tagset with full details
 app.get('/api/tags', (_req: Request, res: Response) => {
   try {
     const tags = loadTantraYuktiTags();
@@ -32,47 +31,8 @@ app.get('/api/tags', (_req: Request, res: Response) => {
   }
 });
 
-// List all IKML corpora metadata & tag summaries
-app.get('/api/corpora', (_req: Request, res: Response) => {
-  try {
-    const corpora = getAllCorporaMeta();
-    res.json({ corpora });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : 'Failed to load corpora';
-    res.status(500).json({ error: message });
-  }
-});
-
-// Query sentences in a corpus
-app.get('/api/corpora/:id/sentences', (req: Request, res: Response) => {
-  try {
-    const corpusId = String(req.params.id || '');
-    const q = typeof req.query.q === 'string' ? req.query.q : undefined;
-    const tag = typeof req.query.tag === 'string' ? req.query.tag : undefined;
-    const hasSambandha = req.query.hasSambandha === 'true';
-    const aroundId =
-      typeof req.query.aroundId === 'string' ? req.query.aroundId : undefined;
-    const offset =
-      typeof req.query.offset === 'string' ? Number(req.query.offset) : 0;
-    const limit =
-      typeof req.query.limit === 'string' ? Number(req.query.limit) : 30;
-
-    const result = queryCorpusSentences(corpusId, {
-      q,
-      tag,
-      hasSambandha,
-      aroundId,
-      offset: Number.isFinite(offset) ? offset : 0,
-      limit: Number.isFinite(limit) ? limit : 30,
-    });
-    res.json(result);
-  } catch (err) {
-    const message = err instanceof Error ? err.message : 'Failed to query corpus';
-    res.status(404).json({ error: message });
-  }
-});
-
-// Auto-parse Sanskrit sentences into RST tree using Gemini + TantraYukti taxonomy
+// Parse unseen/untagged Sanskrit sentences into an RST tree + TantraYukti tags
+// Grounded privately on the server using the tagged IKML corpora
 app.post('/api/parse-rst', async (req: Request, res: Response) => {
   try {
     const body = req.body as {
@@ -122,8 +82,6 @@ app.post('/api/assistant', async (req: Request, res: Response) => {
       selectedEduText:
         typeof body.selectedEduText === 'string' ? body.selectedEduText : undefined,
       activeTags: Array.isArray(body.activeTags) ? body.activeTags : undefined,
-      corpusContext:
-        typeof body.corpusContext === 'string' ? body.corpusContext : undefined,
     });
     res.json(result);
   } catch (err) {

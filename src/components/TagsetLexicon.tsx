@@ -243,7 +243,7 @@ export function TagsetLexicon({
               </div>
               <div>
                 <label className="block text-xs font-medium text-slate-700 mb-1">
-                  Default RST Nuclearity
+                  Default Nuclearity
                 </label>
                 <select
                   value={draftNuclearity}

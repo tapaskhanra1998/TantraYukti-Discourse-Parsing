@@ -7,40 +7,27 @@ import type {
   TagCount,
 } from '../shared/types.ts';
 
-interface CorpusConfig {
-  id: string;
-  title: string;
-  sanskritTitle: string;
-  filename: string;
-}
-
-const CORPORA_CONFIG: CorpusConfig[] = [
-  {
-    id: 'tarkasangraha',
-    title: 'Tarkasaṅgraha-Mūla',
-    sanskritTitle: 'तर्कसङ्ग्रह-मूलम्',
-    filename: 'Tarkasangraha-Moola_fea0413f.txt',
-  },
-  {
-    id: 'tarkadeepika',
-    title: 'Tarkadīpikā',
-    sanskritTitle: 'तर्कदीपिका',
-    filename: 'Tarkadeepika-all_c035d1a2.txt',
-  },
-  {
-    id: 'mahabhashya',
-    title: 'Vyākaraṇa-Mahābhāṣyam',
-    sanskritTitle: 'व्याकरण-महाभाष्यम्',
-    filename: 'Vyakarana-Mahabhashyam-all_87aabf77.txt',
-  },
-];
-
 interface ParsedCorpus {
   meta: CorpusMeta;
   sentences: CorpusSentence[];
 }
 
+export interface CorpusExemplar {
+  sentences: Array<{
+    id: string;
+    text: string;
+    tantrayuktiTags: string[];
+    sambandhaLinks: Array<{
+      srcPhrase: string;
+      targetPhrase: string;
+      relation: string;
+      direction: string;
+    }>;
+  }>;
+}
+
 const corpusCache = new Map<string, ParsedCorpus>();
+let discoveredFilesSignature = '';
 
 function countMapToSortedArray(map: Map<string, number>): TagCount[] {
   return Array.from(map.entries())
@@ -48,20 +35,38 @@ function countMapToSortedArray(map: Map<string, number>): TagCount[] {
     .sort((a, b) => b.count - a.count);
 }
 
-function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
-  const filePath = path.join(
-    process.cwd(),
-    'public',
-    'assets',
-    'aistudio',
-    config.filename,
-  );
-  if (!fs.existsSync(filePath)) {
-    throw new Error(`Corpus file not found: ${filePath}`);
-  }
+function discoverIkmlFiles(): string[] {
+  const dirs = [
+    path.join(process.cwd(), 'public', 'assets', 'aistudio'),
+    path.join(process.cwd(), 'data', 'corpora'),
+  ];
+  const files: string[] = [];
 
+  for (const dir of dirs) {
+    if (!fs.existsSync(dir)) continue;
+    for (const entry of fs.readdirSync(dir)) {
+      if (!entry.endsWith('.txt') && !entry.endsWith('.ikml')) continue;
+      const fullPath = path.join(dir, entry);
+      if (!fs.statSync(fullPath).isFile()) continue;
+      // Inspect first 1KB to confirm IKML [grantha] / [va id= format
+      const fd = fs.openSync(fullPath, 'r');
+      const buf = Buffer.alloc(1024);
+      const bytesRead = fs.readSync(fd, buf, 0, 1024, 0);
+      fs.closeSync(fd);
+      const head = buf.subarray(0, bytesRead).toString('utf-8');
+      if (head.includes('[grantha') || head.includes('[va id=')) {
+        files.push(fullPath);
+      }
+    }
+  }
+  return files.sort();
+}
+
+function parseIkmlCorpusFile(filePath: string): ParsedCorpus {
   const content = fs.readFileSync(filePath, 'utf-8').replace(/\r\n/g, '\n');
   const lines = content.split('\n');
+  const filename = path.basename(filePath);
+  const id = filename.replace(/\.[^.]+$/, '');
 
   const sentences: CorpusSentence[] = [];
   const vakyaCounts = new Map<string, number>();
@@ -116,7 +121,6 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
     const indent = indentMatch ? indentMatch[1].length : 0;
     const trimmed = line.trim();
 
-    // New sentence [va id=... rel_id=...] <text>
     const vaMatch = trimmed.match(
       /^\[va\s+id=([^\s\]]+)\s+rel_id=([^\]]+)\]\s*(.*)$/,
     );
@@ -138,7 +142,6 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
 
     if (!currentVa) continue;
 
-    // Top-level words under [va]
     const paMatch = trimmed.match(/^\[pa\s+[^\]]+\]\s*(.+)$/);
     if (paMatch && indent <= vaIndent + 2) {
       const word = paMatch[1].trim();
@@ -147,14 +150,12 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
       continue;
     }
 
-    // Direct attributes of [va]
     if (trimmed.startsWith('[.treatise_tag]')) {
       const val = trimmed.replace('[.treatise_tag]', '').trim();
       if (val && val !== '-') currentVa.treatiseTag = val;
       continue;
     }
 
-    // [smb id=...] block
     const smbMatch = trimmed.match(/^\[smb\s+id=([^\s\]]+)[^\]]*\]/);
     if (smbMatch) {
       flushSmb();
@@ -215,7 +216,6 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
       }
     }
 
-    // Sentence-level [tantrayukti ...], [mimamsa ...], [vyakarana ...]
     if (trimmed.startsWith('[tantrayukti') && indent <= vaIndent + 2) {
       flushSmb();
       activeBlock = 'tantrayukti';
@@ -268,10 +268,10 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
   ).length;
 
   const meta: CorpusMeta = {
-    id: config.id,
-    title: config.title,
-    sanskritTitle: config.sanskritTitle,
-    filename: config.filename,
+    id,
+    title: filename,
+    sanskritTitle: '',
+    filename,
     sentenceCount: sentences.length,
     taggedSentenceCount,
     relationCount: totalRelations,
@@ -282,84 +282,138 @@ function parseIkmlCorpus(config: CorpusConfig): ParsedCorpus {
   return { meta, sentences };
 }
 
-export function getAllCorporaMeta(): CorpusMeta[] {
-  return CORPORA_CONFIG.map((cfg) => {
-    if (!corpusCache.has(cfg.id)) {
-      corpusCache.set(cfg.id, parseIkmlCorpus(cfg));
+function ensureCorporaLoaded(): ParsedCorpus[] {
+  const files = discoverIkmlFiles();
+  const signature = files.join('|');
+  if (signature !== discoveredFilesSignature) {
+    corpusCache.clear();
+    discoveredFilesSignature = signature;
+  }
+
+  return files.map((filePath) => {
+    if (!corpusCache.has(filePath)) {
+      corpusCache.set(filePath, parseIkmlCorpusFile(filePath));
     }
-    return corpusCache.get(cfg.id)!.meta;
+    return corpusCache.get(filePath)!;
   });
 }
 
-export function queryCorpusSentences(
-  corpusId: string,
-  options: {
-    q?: string;
-    tag?: string;
-    hasSambandha?: boolean;
-    aroundId?: string;
-    offset?: number;
-    limit?: number;
-  },
-): { total: number; sentences: CorpusSentence[]; meta: CorpusMeta } {
-  const cfg = CORPORA_CONFIG.find((c) => c.id === corpusId);
-  if (!cfg) {
-    throw new Error(`Unknown corpus: ${corpusId}`);
-  }
-  if (!corpusCache.has(cfg.id)) {
-    corpusCache.set(cfg.id, parseIkmlCorpus(cfg));
-  }
-  const parsed = corpusCache.get(cfg.id)!;
+const DISCOURSE_MARKERS = [
+  'ननु',
+  'चेत्',
+  'तर्हि',
+  'तस्मात्',
+  'अतः',
+  'यथा',
+  'इति',
+  'अथ',
+  'किम्',
+  'वा',
+  'न',
+  'च',
+  'यतः',
+  'तत्र',
+  'उक्तम्',
+  'वक्ष्यति',
+  'मते',
+  'अपवाद',
+  'लक्षण',
+  'हेतु',
+];
 
-  if (options.aroundId) {
-    const idx = parsed.sentences.findIndex((s) => s.id === options.aroundId);
-    if (idx !== -1) {
-      const start = Math.max(0, idx - 3);
-      const end = Math.min(parsed.sentences.length, idx + 6);
-      return {
-        total: parsed.sentences.length,
-        sentences: parsed.sentences.slice(start, end),
-        meta: parsed.meta,
-      };
+/**
+ * Retrieves relevant multi-sentence annotated windows from the private IKML corpora
+ * to serve as few-shot grounding exemplars when parsing unseen untagged Sanskrit input.
+ */
+export function retrieveCorpusExemplars(
+  inputText: string,
+  maxWindows = 6,
+): CorpusExemplar[] {
+  const corpora = ensureCorporaLoaded();
+  if (corpora.length === 0) return [];
+
+  const inputTokens = new Set(
+    inputText
+      .replace(/[।॥?!.,()]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 2),
+  );
+  const inputMarkers = DISCOURSE_MARKERS.filter((m) => inputText.includes(m));
+
+  interface ScoredWindow {
+    score: number;
+    tagKey: string;
+    exemplar: CorpusExemplar;
+  }
+
+  const candidates: ScoredWindow[] = [];
+
+  for (const corpus of corpora) {
+    const sents = corpus.sentences;
+    for (let i = 0; i < sents.length; i += 3) {
+      const windowSlice = sents.slice(i, Math.min(sents.length, i + 4));
+      const taggedCount = windowSlice.filter(
+        (s) => s.tantrayuktiTags.length > 0,
+      ).length;
+      if (taggedCount < 2) continue;
+
+      const joined = windowSlice.map((s) => s.text).join(' ');
+      let score = 0;
+
+      for (const marker of inputMarkers) {
+        if (joined.includes(marker)) score += 3;
+      }
+      for (const tok of inputTokens) {
+        if (joined.includes(tok)) score += 2;
+      }
+      // Prefer windows that demonstrate both vākya tags and sambandha links
+      const smbCount = windowSlice.reduce(
+        (acc, s) => acc + s.sambandhaLinks.length,
+        0,
+      );
+      if (smbCount > 0) score += 2;
+      score += taggedCount * 0.5;
+
+      const primaryTag =
+        windowSlice.find((s) => s.tantrayuktiTags.length > 0)?.tantrayuktiTags[0] ??
+        'general';
+
+      candidates.push({
+        score,
+        tagKey: primaryTag,
+        exemplar: {
+          sentences: windowSlice.map((s, idx) => ({
+            id: `ex-${idx + 1}`,
+            text: s.text,
+            tantrayuktiTags: s.tantrayuktiTags,
+            sambandhaLinks: s.sambandhaLinks
+              .filter((l) => l.tantrayuktiSambandha || l.nyayaSambandha)
+              .slice(0, 2)
+              .map((l) => ({
+                srcPhrase: l.srcPhrase,
+                targetPhrase: l.targetPhrase,
+                relation: l.tantrayuktiSambandha || l.nyayaSambandha,
+                direction: l.direction,
+              })),
+          })),
+        },
+      });
     }
   }
 
-  let filtered = parsed.sentences;
+  candidates.sort((a, b) => b.score - a.score);
 
-  if (options.tag) {
-    const tagLower = options.tag.toLowerCase();
-    filtered = filtered.filter(
-      (s) =>
-        s.tantrayuktiTags.some((t) => t.toLowerCase().includes(tagLower)) ||
-        s.sambandhaLinks.some(
-          (l) =>
-            l.tantrayuktiSambandha.toLowerCase().includes(tagLower) ||
-            l.nyayaSambandha.toLowerCase().includes(tagLower),
-        ),
-    );
+  // Pick top diverse exemplars across different TantraYukti tag categories
+  const selected: CorpusExemplar[] = [];
+  const seenPrimaryTags = new Set<string>();
+
+  for (const cand of candidates) {
+    if (selected.length >= maxWindows) break;
+    if (!seenPrimaryTags.has(cand.tagKey) || selected.length >= maxWindows - 2) {
+      seenPrimaryTags.add(cand.tagKey);
+      selected.push(cand.exemplar);
+    }
   }
 
-  if (options.hasSambandha) {
-    filtered = filtered.filter((s) => s.sambandhaLinks.length > 0);
-  }
-
-  if (options.q && options.q.trim()) {
-    const qLower = options.q.trim().toLowerCase();
-    filtered = filtered.filter(
-      (s) =>
-        s.text.toLowerCase().includes(qLower) ||
-        s.id.toLowerCase().includes(qLower) ||
-        (s.split && s.split.toLowerCase().includes(qLower)) ||
-        s.tantrayuktiTags.some((t) => t.toLowerCase().includes(qLower)),
-    );
-  }
-
-  const offset = Math.max(0, options.offset ?? 0);
-  const limit = Math.min(100, Math.max(1, options.limit ?? 30));
-
-  return {
-    total: filtered.length,
-    sentences: filtered.slice(offset, offset + limit),
-    meta: parsed.meta,
-  };
+  return selected;
 }

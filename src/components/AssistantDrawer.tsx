@@ -22,7 +22,7 @@ interface AssistantDrawerProps {
 const MODE_OPTIONS: Array<{ id: AssistantMode; label: string; hint: string }> = [
   { id: 'translate', label: 'Translate', hint: 'Padaccheda, gloss & English translation' },
   { id: 'grammar', label: 'Sandhi & Anvaya', hint: 'Compound split & syntactic prose order' },
-  { id: 'tantrayukti', label: 'Explain TantraYukti', hint: 'Discourse devices & RST structure' },
+  { id: 'tantrayukti', label: 'Explain TantraYukti', hint: 'Discourse devices & Tantra-Parser structure' },
   { id: 'qa', label: 'Ask Question', hint: 'Free-form Sanskrit & Śāstra Q&A' },
 ];
 
