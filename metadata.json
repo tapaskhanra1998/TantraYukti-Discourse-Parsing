@@ -1,0 +1,8 @@
+{
+  "name": "TantraYukti Discourse Parsing",
+  "description": "Node.js migration of tapaskhanra1998/TantraYukti-Discourse-Parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

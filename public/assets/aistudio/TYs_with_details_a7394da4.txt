@@ -1,0 +1,912 @@
+﻿0श्रीगुरुभ्यो नमः
+
+
+
+
+
+
+Note: Mainly, this document aims to show the shabdabodha of Kashika sentences. 
+1. अतीतावेक्षण atītāvekṣaṇa (Reference to the past statement) 
+   * Description: 
+      1. Etymology: 
+         1. अति - क्रम् + क्त(कर्तरि) = अतिक्रान्तः, अव - ईक्ष् + ल्युट् = अवेक्षणम्,अतिक्रान्तस्य अवेक्षणम् (षष्ठीतत्पुरुषः), यत् अतिक्रान्तं तस्य अवलोकनम् इत्यर्थः|
+      2. Lexicon: 
+         1. Terminologies Of Ayurveda[1]:
+Atītāvekṣaṇaṃ: methods of referring back to the earlier portion of the book for information on a particular subject without which the present topic cannot be understood properly
+         2.    3. Synonyms: 
+   1. Sanskrit: 
+अतीतावेक्षणम्, अतिक्रान्तावेक्षणम्, अतीतावेक्षा, अतीतापेक्षणम् 
+   2. English: 
+      * Definition: 
+      1. यत्पूर्वमुक्तं तदतिक्रान्तावेक्षणम् - SS 
+      2. अतीतापेक्षा नाम यत्रातीतं पदमपेक्ष्य सम्बन्धार्थता भवति सातीतापेक्षा - TYV 
+      * Concept:
+      1. To give reference to a statement stated previously. 
+      2. To point out a related occurrence or topic elaborated on previously. 
+      * Markers: 
+      1. सः, तद्, यद्-तद्, यदा-तदा, तत्र, पूर्वत्र, पूर्वस्मिन् 
+      * Examples -
+      1. General:
+      1. रामो वनं गत्वा चत्वारि वर्षाणि तत्र न्यवसत्। तेषु वर्षेषु, सः ऋषीणां सेवां कृतवान्।
+      2. अर्जुनः युद्धे वीर्यम् अदर्शयत्। तस्य वीर्यम् महाभारतग्रन्थे वर्णितम्।
+      2. Classical: 
+      1. यथाविध्यनुप्रयोगः पूर्वस्मिन् 3.4.4, क्रियासमभिहारे लोट्; लोटो हिस्वौ; वा च तध्वमोः 3.4.2
+3.4.4 is to be connected to 3.4.2
+      2. कर्मणि च येन संस्पर्शात् कर्तुः शरीरसुखम्३.३.११६ इत्ययं योग उभयथा वर्ण्यते — कर्मण्युपपदे भावे ल्युड् भवति, कर्मण्यभिधेये ल्युड् भवतीति।
+तत्र पूर्वस्मिन् सूत्रार्थे भाववचनोदाहरणानि, उत्तरत्र कर्मवचनोदाहरणानि। (सूत्र. 6.2.150 काशिका)
+      3. धात्वेकदेशो धातुः, तस्य लोपो यस्मिन्नार्धधातुके, तदार्धधातुकं धातुलोपं, तत्र ये गुणवृद्धी प्राप्नुतस्ते न भवतः । (सूत्र. 1.1.4 काशिका)
+      4.  उक्तं च भाष्ये-किं पुनरास्यं, लोकिकमोष्ठात्प्रभृति प्राक्काकलकात् इति।  (सूत्र. 1.1.9 बालमनोरमा) 
+      5. उक्तं चैतन्नियमार्थोऽयमारम्भ इति। (सूत्र 1.1.66 भाष्यम्) 
+         2. अतिदेश atideśa (Extension of application to analogous topics)
+         * Description: 
+         1. Etymology: 
+         2. Lexicon: 
+         1. Terminologies Of Ayurveda:
+Atideśaḥ: such statements of the author permitting incorporation of useful knowledge from elsewhere not described by him
+            3.             * Definition: 
+            1. अतिदेशस्तु पूर्वोक्तन्यायस्यानुषङ्गिता - TYV
+            2. अन्यसम्बन्धिनां धर्माणामन्यत्रावस्थापनमतिदेशः - TYV 
+            * Concept:
+            1. To extend the rule relevant to a preceding topic with another one. 
+            2. To impose the special properties of a known subject on another to be known. 
+            * Markers: 
+            1. अतिदेश, अतिदिश्यते, वत्, तद्वत्, तथा (तथायुक्तं चानीप्सितम्) 
+            * Examples -
+            1. General: 
+            1. गुरुः पितृवत् पूजनीयः। आचार्यः अपि गुरुवत् पूजनीयः।
+            2. गृहस्थः सत्यं वदेत्। सन्न्यास्यपि सत्यम् वदेत्।
+            2. Classical:
+            1. लोटो लङ्वत् 
+अतिदेशोऽयम्। लोटो लङ्वत् कार्यं भवति। (सूत्र. 3.4.85 काशिका) 
+            2. अङ्गाधिकारविहितं कार्यम् इह अतिदिश्यते (सूत्र. 6.4.62 काशिका) 
+            3. तथायुक्तं चानीप्सितम् 
+            4. परवल्लिङ्गं द्वन्द्वतत्पुरुषयोः 
+
+
+               3. अधिकरण adhikaraṇa (Topic of discussion)
+               * Description: 
+               1. Etymology: 
+               2. Lexicon: 
+               1. Terminologies Of Ayurveda:
+Adhikaraṇaṃ: the main theme on which the entire science is built; or the context of elucidation or discussion. 
+               2.                   3.                   * Definition: 
+                  1. अधिकरणं नाम यमर्थमधिकृत्य प्रवर्तते कर्ता - CS 
+                  * Concept:
+                  1. To identify or highlight the main topic or theme of the subject. 
+                  2. Establishing a link between the divergent themes within a work. 
+                  3. To highlight a particular heading for every sub-set of a work. 
+                  * Sub-set: 
+                  1. शास्त्र (ग्रन्थ) - 
+                  2. स्थान (ग्रन्थभागः) - 
+                  3. अध्याय (स्थानभागः) - 
+                  4. प्रकरण (अध्यायभागः) - 
+                  5. वाक्य (प्रकरणभागः) - 
+                  * Markers: (Semantic markers) 
+                  1. शास्त्र (मङ्गलाचरण) - 
+                  2. स्थान (अथ) - 
+                  3. अध्याय (अथ, ) - 
+                  4. प्रकरण (अथ, आरभते…) - 
+                  5. वाक्य (निरूपयति, वक्ष्यति, प्रवक्ष्यति, वक्ष्यते…) - 
+                  * Examples - (select a portion from kashika) 
+                  1. General: 
+                  1. अयं अध्यायः धर्मस्य स्वरूपं निरूपयति। धर्मः त्रयोदशभिः लक्षणैः परिभाष्यते।
+                  2. अस्य वाक्यस्य विषयः योगः। योगः चित्तवृत्तिनिरोधः इति पातञ्जले व्याख्यातम्।
+                  2. Classical:
+                  1. काशिका 
+                  2. प्रथमाध्यायः 
+                  3. प्रथमपादः 
+                  4. प्रगृह्यसंज्ञा 
+                  5. सूत्राणि (काशिकावाक्यानि) (1.1.11 - 19) 
+
+
+                  4. अनागतावेक्षण anāgatāvekṣaṇa (Reference to the future statement)
+                  * Description: 
+                  1. Etymology: आ - गम् + क्त = आगतः, न आगतः = अनागतः, अव - ईक्ष् + ल्युट् = अवेक्षणम्, अनागतस्य अवेक्षणम् = अनागतावेक्षणम् 
+                  2. Lexicon: 
+                  1. Goldstucker: 
+अनागतावेक्षण Tatpur. n. (-णम्) Looking or referring to what is to come or follows (e. g. in a book &c.). E. अनागत and अवेक्षण. 
+                  2. Terminologies Of Ayurveda:
+Anāgatavekṣaṇaṃ: the statement that points to prospective reference. 
+                     3.                      * Definition: 
+                     1. अनागतापेक्षा नाम यत्रानागतेनार्थेन सम्बन्धिता भवति सानागतापेक्षा - TYV 
+                     * Concept:
+                     1. This is to show the reference to a posterior topic, which will be stated later. 
+                     2. To substantiate the topic by assuming the rule's validity to be stated later. 
+                     * Markers: (Denoted by लट्, लृट् primarily)
+                     1. दर्शयिष्यति-ते, प्रतिपादयिष्यति-ते, वक्ष्यति-ते, निरूपयिष्यति-ते
+                     * Examples -
+                     1. General:
+                     1. यदहमिदानीं वक्तास्मि ततः सर्वं स्पष्टं भविष्यति। धर्मस्य स्वरूपं चित्तशुद्धिः इति वक्तव्यम्।
+                     2. अग्रे कथयिष्यामः पाणिनीयस्य महत्त्वम्। पाणिनीयं व्याकरणं सर्वेषां शास्त्राणां मूलं भवति।
+                     2. Classical:
+                     1. वृद्धिगुणौ स्वसंज्ञया शिष्यमाणाविक एव स्थाने वेदितव्यौ।
+वक्ष्यति - सार्वधातुकार्द्धधातुकयोः ७.३.८४ अङ्गस्य गुण - इति । (काशिका. - सूत्र. 1.1.3) click here
+                     2. यदित ऊर्ध्वमनुक्रमिष्यामः, तद् विभाषा भवति। वक्ष्यति (सूत्र. - 2.1.11 काशिका)
+
+
+                        5. अनुमत anumata (Approval, agreement, consent)
+                        * Description: 
+                        1. Etymology: 
+                        2. Lexicon: 
+                        1. Terminologies Of Ayurveda:
+Anumataḥ: statements of agreement with the opinion of others. 
+                           3.                            * Definition: 
+                           1. अनुमतं नाम एकीयमतास्यानिवारणेनाऩुमननम् - CS 
+                           2. परपक्षस्य भिन्नस्याङ्गीकरणम् अऩुमतम् - TYV 
+                           * Concept:
+                           1. To accord the views of the other thinkers. 
+                           2. To accept the different opinions of other scholars without any refutation. 
+                           * Markers: ()
+                           1. मतेन, मते, इत्यन्ये, तन्मते, तन्मतेन, इत्येके, इत्यपरे, इत्याह 
+                           * Examples -
+                           1. General:
+                           1. गुरुः उक्तवान् यद् धर्मः चित्तशुद्धिः। एवं मम अपि अभिप्रायः।
+                           2. मित्रम् उक्तवान् यद् सत्त्वं ज्ञानस्य कारणम्। ममापि तत्समीचीनम्।
+                           2. Classical:
+                           1. सम्बुद्धिनिमित्तो य ओकारः स शाकल्यस्याचार्यस्य मतेन प्रगृह्यसंज्ञो भवति (काशिका.-सूत्र. 1.1.16)
+                           2. मलोपश्च। 
+इति वार्तिककारमतम्। (सूत्र. 8.1.67 काशिका)
+
+
+                              6. अपदेश apadeśa (Reference to add a reason or cause)
+                              * Description: 
+                              1. Etymology: 
+                              2. Lexicon: 
+                              1. Terminologies Of Ayurveda:
+apadeśaḥ: statements which point out the definite cause for an effect and that such a cause as indispensable. 
+                                 3.                                  * Definition: 
+                                 1. अपदेशो नाम यत्प्रतिज्ञातार्थसाधनाय हेतुवचनम् - CS 
+                                 * Concept:
+                                 1. To provide a cause-and-effect relationship proposed explicitly. 
+                                 2. To quote anyone’s opinion on a particular subject to show one’s view employing words explicitly used. (This is a compliment of the TY अनुमत.)
+                                 * Markers: (हेतुहेतुमद्भाव/Conditional)
+                                 1. यदि-तर्हि, यदि-ततः, यदि-तदा, यदि-कथम्, यतः-ततः, इति-...
+                                 * Examples -
+                                 1. General:
+                                 1. विद्या गुरुकुले अधीता। तस्मात् सः विद्वान् अभवत्।
+                                 2. मेघाः अत्यधिकं वर्षन्ति। अतः नदी पूर्णा अभवत्।
+                                 2. Classical:
+                                 1. यदि विध्यर्थम् एतत्, सार्वधातुकसंज्ञाया अपवादः।
+तर्हि उदुब्जाञ्चकार, उदुम्भाञ्चकार इति कर्त्रभिप्राये क्रियाफले अत्मनेपदं प्राप्नोति। (सूत्र. 1.3.63 काशिका)
+                                 2. होतृ ऌकारः, होतॄकारः - उभयोः ऋवर्णस्य ऌवर्णस्य चान्तरतमः सवर्णो दीर्घो नास्तीति ऋकार एव दीर्घो भवति । (सूत्र. 1.1.9 काशिका)
+
+
+                                    7. अपवर्ग apavarga (Exception to the general rule)
+                                    * Description: 
+                                    1. Etymology: 
+                                    2. Lexicon: 
+                                    1. Terminologies Of Ayurveda:
+Apavargaḥ: Statements that indicate or include an exception to a general rule.
+                                       3.                                        * Definition: 
+                                       1. अपवर्गो नाम साकल्येनोद्दिष्टस्यैकदेशापकर्षणम् - TYV 
+                                       * Concept:
+                                       1. To state the exception to a general rule comprehensively said formerly. 
+                                       2. To prove a relationship between उत्सर्ग-अपवाद methodology. 
+                                       * Markers: ()
+                                       1. न, न च, न वा, न तु, न हि, नापि, अपवाद, अपवादोऽयम्, 
+                                       * Examples -
+                                       1. General: 
+                                       1. सर्वे जनाः सत्यं वदन्ति। किन्तु कश्चित् कपटी असत्यं वदति।
+                                       2. गुरुकुले छात्राः विनयिनः भवन्ति। किन्तु कोऽपि छात्रः अविनयी दृश्यते।
+                                       2. Classical:
+                                       1. इको गुणवृद्धी, न धातुलोप आर्धधातुके 
+धात्वेकदेशो धातुः, तस्य लोपो यस्मिन्नार्धधातुके, तदार्धधातुकं धातुलोपं, तत्र ये गुणवृद्धी प्राप्नुतस्ते न भवतः । (Example for अतीतावेक्षण as well)
+                                       2. लिडादेशस्तिङार्धधातुकसंज्ञो भवति। 
+सार्वधातुकसंज्ञाया अपवादः।  (सूत्र. 3.4.115 काशिका) 
+
+
+                                          8. अर्थापत्ति arthāpatti (Presumption or implication)
+                                          * Description: 
+                                          1. Etymology: 
+                                          2. Lexicon: 
+                                          1. Terminologies Of Ayurveda:
+Arthāpattiḥ: Statements made in such a manner which gives room for inferences of a different meaning.
+                                             3.                                              * Definition: 
+                                             1. अर्थापत्तिर्नाम यदकीर्तितमापद्यते सार्थापत्तिः यथा नक्तं दधिभोजननिषेधः, अर्थाद्दिवा भुञ्जीत इत्यापद्यते। - CS
+                                             * Concept:
+                                             1. To obtain the intended meaning differently by the force of the meanings of the words employed. 
+                                             2. Understanding the implied meaning is generally the opposite of the expressed one. 
+                                             * Markers: ()
+                                             1. गम्यते, 
+                                             * Examples -
+                                             1. General:
+                                             1. देवदत्तः दिने न भुङ्क्ते। तस्मात् स रात्रौ भुङ्क्ते।
+                                             2. `राजा सर्वान् शत्रून् विजितवान्। तस्मात् राजा अद्य निर्भयः।
+                                             2. Classical: 
+                                             1. एवमन्यत्र अपि यथायोगमज्ञातता विज्ञेया। (सूत्र. 5.3.73 काशिका) 
+                                             2. उपयजेः छन्दस्य इव, न भाषायाम् इति। (सूत्र. 3.2.73 काशिका) 
+                                             3. शाकल्यग्रहणान्मतान्तरे न भवतीति गम्यते। (सूत्र. 8.3.19 बालमनोरमा) 
+
+
+                                             9. उत्तरपक्ष uttarapakṣa (Reply to the objection)
+                                             * Description: 
+                                             1. Etymology: 
+                                             2. Lexicon: 
+                                             1. Terminologies Of Ayurveda:
+Uttaraṃ: Rejoinder or reply
+                                                3.                                                 * Definition: 
+                                                1. तस्य निर्णयवाक्यमुत्तरपक्षः - KA 
+                                                * Concept:
+                                                1. To refute or reply to an opponent in a dialogue between पूर्वपक्ष and उत्तरपक्ष. 
+                                                2. To resolve the issue argued by an opponent (पूर्वपक्ष),. 
+                                                * Markers: ()
+                                                1. तदुच्यते, तदुक्तम्,  
+                                                * Examples -
+                                                1. General:
+                                                1. देवदत्तः स्थूलः, अतः स उदकक्रीडायां अशक्तः। देवदत्तः स्थूलः स्यात्, किन्तु स उदकक्रीडायाम् अत्यन्तं कुशलः।
+                                                2. योगः केवलं स्थूलदेहानां चञ्चलचित्तानां च न सिध्यति। योगः चित्तस्य स्थैर्यं करोतिः, तस्मात् चञ्चलचित्तानां योगः विशेषतः अपेक्षितः।
+                                                2. Classical:
+                                                1. गतिकारकोपपदानां कृद्भिः सह समासवचनं प्राक् सुबुत्पत्तेः इति बहुलं तदुच्यते, कर्तृकरणे कृता बहुलम् २.१.३२ इति। (सूत्र. 4.1.50 काशिका) 
+                                                2. ननु वद व्यक्तायां वाचि इत्येव पठ्यते, तत्र किं व्यक्तवाचाम् इति विशेषणेन? 
+प्रसिद्ध्युपसंग्रहार्थमेतत्। (सूत्र.1.3.48 काशिका) 
+
+
+                                                   10. उद्देश uddeśa (Mention in brief)
+                                                   * Description: 
+                                                   1. Etymology: 
+                                                   2. Lexicon: 
+                                                   1. Terminologies Of Ayurveda:
+Uddeśa: Concise statement; statements briefly enunciating a theme or an object.
+                                                      3.                                                       * Definition: 
+                                                      1. उद्देशो नाम संक्षेपाभिधानम् - CS 
+                                                      2. समासवचनमुद्देशः - SS 
+                                                      3. उद्देशः समवायोक्तिरिति प्राहुर्मनीषिणः - TYV 
+                                                      * Concept:
+                                                      1. To make a brief mention of all the aspects of a topic. 
+                                                      2. To name the header of a topic in brief. 
+                                                      3. To indicate a past or future statement in brief. 
+                                                      4. To enumerate a topic to be explained later with the help of TY (निर्देश),.
+                                                      * Markers: ()
+                                                      1. इति, इत्यादि, 
+                                                      * Examples - 
+                                                      1. General:
+                                                      1. धर्मस्य स्वरूपं परिगण्यते। धर्मः चित्तशुद्ध्याः साधनं, लोककल्याणस्य च हेतुर्भवति।
+                                                      2. अस्य पाठस्य विषयः योगः। योगः चित्तवृत्तिनिरोधः इति महर्षिः पातञ्जलिः व्याचष्टे।
+                                                      2. Classical:
+                                                      1. पुष्पेभ्यः स्पृहयति इत्यादि (सूत्र. 2.3.13)
+                                                      2. ओदनं पचति, सक्तून् पिबति इत्यादिषु न स्यात्। (सूत्र. 2.1.45)
+                                                      3. कारके इत्यधिकारो वेदितव्यः (सूत्र. 1.4.23 काशिका)
+                                                      4. धातोः 3.1.91, + धातुशब्दः पूर्वाचार्यसंज्ञा। (सूत्र. 1.3.1 काशिका) 
+
+
+                                                      11. उद्धार uddhāra (Extraction, extrication)
+                                                      * Description: 
+                                                      1. Etymology: 
+                                                      2. Lexicon: 
+                                                      1. Terminologies Of Ayurveda:
+Uddhāraḥ: Re-affirmation; statements which are reaffirmed after refuting the views of others. 
+                                                         * Definition: 
+                                                         1. उद्धारो नाम शास्त्रारम्भप्रत्याख्यानादिचोद्यस्य समाधानम् - AH 
+                                                         * Concept:
+                                                         1. To extract informative data from an appropriate statement. 
+                                                         2. To point out flaws in anyone’s view and to raise a viewpoint. 
+                                                         * Markers: ()
+                                                         1. इति ज्ञापयति, ज्ञापितम्, इत्युक्तं भवति, तद्युक्तम्, युक्तम्, सत्यम् एतत्, इति ज्ञातम्, ज्ञायते, विज्ञायते 
+                                                         * Examples -
+                                                         1. एवं तर्ह्येतज् ज्ञापयति कतमशब्दोऽन्यत्र अपि वर्तते इति। (सूत्र. 2.1.63 काशिका)
+                                                         2. प्रधाय, प्रस्थाय इत्यादिषु हिप्रभृतीनन्तरङ्गानपि विधीन् बहिरङ्गो ल्यब् बाधते एव इति ज्ञापितम् एतत्। (सूत्र. 7.1.37 काशिका) 
+                                                         3. वाऽसरूपविधिर्न अस्ति इत्युक्तम् (सूत्र. 3.2.101 काशिका)
+                                                         4. अणौ इति किम्? चेतयमानं प्रयोजयति चेतयते, इति केचित् प्रत्युदाहरन्ति तद्युक्तम् 
+                                                         5. दिग्ग्रहणे पुनः क्रियमाणे ज्ञायते दिगुपदिष्टसमासे विभाषा, अन्यत्र प्रतिषेधः इति । (सूत्र. 1.1.28 काशिका) 
+
+
+                                                         12. उपदेश upadeśa (Instruction, advice, authentication, order)
+                                                         * Description: 
+                                                         1. Etymology: 
+                                                         2. Lexicon: 
+                                                         1. Terminologies Of Ayurveda:
+Upadeśaḥ: Authoritative instructions; statements of enlightened persons which are in the form of advice or injunction.
+                                                            * Definition: 
+                                                            1. उपदेशो नामाप्तानुशासनम् - CS 
+                                                            2. उपदेशो नाम शुद्धस्याप्तवचनस्य कीर्तनमुपदेशः - TYV 
+                                                            * Concept: (धातुसूत्रगणोणादिप्रत्ययागमादेशाः… etc.?)
+                                                            1. To demonstrate an authoritative instruction that says, "Do it like this.”. 
+                                                            2. To mark a command as authoritative, it must be followed exactly as stated. 
+                                                            * Markers: ()
+                                                            1. लिङ्, लोट्, कृत्यप्रत्ययाः
+                                                            * Examples -
+                                                            1. कत्र्यादिषु तु संज्ञाशब्देन साहचर्यात् संज्ञानागरं पठ्यते, तस्मिन् नागरेयकम् इति प्रत्युदाहार्यम्। (सूत्र. 4.2.128 काशिका) 
+                                                            2. एवं मध्यमौत्तमयो रुदाहार्यम्। (सूत्र. 3.4.2 काशिका) 
+
+
+                                                            13. उपमान upamāna (Analogy)
+                                                            * Description: 
+                                                            1. Etymology: 
+                                                            2. Lexicon: 
+                                                            1. Terminologies Of Ayurveda:
+Upamānaṃ: Analogy; one of the tools of examination or investigation. 
+                                                               * Definition: 
+                                                               1. दृष्टेनादृष्टस्य साधनमुपमानम् - KA 
+                                                               * Concept: (not poetic उपमा nor उपमान)
+                                                               1. To prove an unfamiliar subject by means of knowledge of a well-known topic. 
+                                                               2. To extend the meaning by comparison, where both objects of comparison share common characteristics or properties. 
+                                                               * Markers: ()
+                                                               1. एवम्, तथैव, तथा सति, 
+                                                               * Examples -
+                                                               1. स एवं व्यवस्थापयितव्यः इति मन्यते। (सूत्र. 4.1.18 काशिका) 
+                                                               2. अ अ अ इति त्रयोऽकारा उदात्तानुदात्तस्वरिताः प्रत्येकं सानुनासिका निरनुनासिकाश्च ह्रस्वदीर्घप्लुतभेदादष्टादशधा भिद्यन्ते। 
+तथा इवर्णः । तथा उवर्णः । तथा ऋवर्णः । (सूत्र. 1.1.9 काशिका)
+
+
+                                                                  14. ऊह्य ūhya (Deduction, inference by reasoning)
+                                                                  * Description: 
+                                                                  1. Etymology: 
+                                                                  2. Lexicon: 
+                                                                  1. Terminologies Of Ayurveda:
+Ūhyaṃ: Deduction; such meaning which is to be reasoned out or guessed from the statement by one's own intelligence. 
+                                                                     * Definition: 
+                                                                     1. अनुक्तकरणमूह्यम् - यावद्दाता प्रतिग्रहीता च नोपहतौ स्यातां तथानुशयं कुशलाः कल्पयेयुः -- KA 
+                                                                     * Concept:
+                                                                     1. To enable the reader to modify the part of the subject matter not stated explicitly.
+                                                                     2. To imagine something and find out the unexpressed meaning without ignoring the context. 
+                                                                     * Markers: ()
+                                                                     1.  कल्प्यते, विपरिणम्यते,         
+                                                                     * Examples -
+                                                                     1. कर्तरि शप् ३.१.६८ इति कर्तृग्रहणम् इह अनुवृत्तं प्रथमया विपरिणम्यते। (सूत्र. 3.1.87 काशिका) 
+                                                                     2. इन्द्र आत्मा, स चक्षुरादिना करणेन अनुमीयते (सूत्र. 5.2.93 काशिका) 
+                                                                     3. ततुत्तरत्र यथायोगं विपरिणम्यते (सूत्र. 6.4.1 काशिका)         
+                                                                     4. अत्र पञ्चम्याः परस्य षष्ठी कल्प्यते। (सूत्र. 7.2.83 काशिका) 
+
+
+                                                                     15. एकान्त ekānta (An invariable rule, a universal statement)
+                                                                     * Description: 
+                                                                     1. Etymology: 
+                                                                     2. Lexicon: 
+                                                                     1. Terminologies Of Ayurveda:
+Ekāntaḥ: Statements which are absolute, not differing from context to context, and could not be modified.
+                                                                        * Definition: 
+                                                                        1. सर्वत्रायत्तमेकान्तः - KA 
+                                                                        2. एकान्तो नाम य एकमेव पक्षमव्यभिचारेण श्रयति नान्यम् - AH
+                                                                        * Concept:
+                                                                        1. To introduce a statement that has no exception. 
+                                                                        2. To obtain the knowledge of a statement that is true in all cases. 
+                                                                        * Markers: ( (नित्यसूत्रम्- नियमसूत्रम्, परिभाषासूत्रम्), )
+                                                                        1. नित्य,  
+                                                                        * Examples -
+                                                                        1. शप् श्यनित्येतयोः शतुः शीनद्योः परतो नित्यं नुमागमो भवति। (सूत्र. 7.1.81 काशिका) 
+                                                                        2. ङितो लकारस्य य उत्तमः, तस्य नित्यं सकारस्य लोपो भवति। (सूत्र. 3.4.99 काशिका) 
+                                                                        3. आङो ङित ईषदादिषु चतुर्ष्वर्थेषु वर्तमानस्य, माङश्च प्रतिषेधवचनस्य छकारे परतस्तुगागमो भवति। 
+पदान्ताद् वा ६.१.७६ इति विकल्पे प्राप्ते नित्यं तुगागमो भवति। (सूत्र. 6.1.74 काशिका)
+
+
+                                                                           16. दृष्टान्त dṛṣṭānta (An example)
+                                                                           * Description: 
+                                                                           1. Etymology: 
+                                                                           2. Lexicon: 
+                                                                           1. Terminologies Of Ayurveda:
+Dṛṣṭāntaḥ: Description of universal truth fully comprehensible by the wise and ignorant person.
+                                                                              * Definition: 
+                                                                              1. तद्युक्तिनिदर्शनं दृष्टान्तः - VDP 
+                                                                              * Concept:
+                                                                              1. To give instances in order to make an extensive illustration (निदर्शन). 
+                                                                              2. To cite an example that makes the argument logically acceptable and delightful. 
+                                                                              * Markers: ()
+                                                                              1.  उदाहरणानि, उदाहरणम्, यथा, तद्यथा, इत्युदाहरणम्
+                                                                              * Examples -
+                                                                              1. प्रसक्तस्यादर्शनं लोपसंज्ञं भवति। 
+गोधाया ढ्रक् ४.१.१२९ — गौधेरः। (सूत्र. 1.1.60 काशिका) 
+                                                                              2. तद्यथा, गङ्गा यमुनामुपतिष्ठते। (सूत्र. 1.3.25 काशिका) 
+                                                                              3. संज्ञायामसम्भवाच् छन्दस्येव उदाहरणानि भवन्ति। (सूत्र. 6.1.64 काशिका) 
+
+
+                                                                                 17. निदर्शन nidarśana (Illustration)
+                                                                                 * Description: 
+                                                                                 1. Etymology: 
+                                                                                 2. Lexicon: 
+                                                                                 1. Terminologies Of Ayurveda:
+Nidarśanaṃ: An Illustrative statement which explains a subject matter with the help of an example understandable to common man.
+                                                                                    * Definition: 
+                                                                                    1. दृष्टान्तव्यक्तिर्निदर्शनम् - SS 
+                                                                                    * Concept:
+                                                                                    1. To prove the meaning of a sentence by means of दृष्टान्त. 
+                                                                                    * Markers: ()
+                                                                                    1.  यथा… इत्यत्र, यथात्र, 
+                                                                                    * Examples -
+                                                                                    1. यथात्राप्रधाने षष्ठीविषये तृतीया, एवं प्रधानेऽपि स्यादिति मन्यते। (सूत्र. 2.3.19 पदमञ्जरी on काशिका) 
+
+
+                                                                                    18. नियोग niyoga (A command, an authoritative order, an injunction, restriction)
+                                                                                    * Description: 
+                                                                                    1. Etymology: 
+                                                                                    2. Lexicon: 
+                                                                                    1. Terminologies Of Ayurveda:
+Niyogaḥ: Injunction; statements in the form of command or orders which are to be followed strictly without doubt or discussion. 
+                                                                                       * Definition: 
+                                                                                       1. नियोगो नामावश्यानुष्ठेयतया विधानम् - CS
+                                                                                       2. नियोगो नाम यो यस्यानुष्ठेयः - AH
+                                                                                       * Concept:
+                                                                                       1. To indicate an injunction of the nature of ‘Do like this, and never otherwise’
+                                                                                       * Markers: ()
+                                                                                       1.  यजेत, जुहुयात्, मा प्रमदः…. 
+                                                                                       * Examples -
+                                                                                       1. ` अग्निष्टोमेन स्वर्गकामो यजेत`इति शास्त्रस्याग्निष्टोमेन करणेन स्वर्ग भावयेदितीममर्थ प्रतिपाद्य, स्वर्गभावनां प्रति करणत्वेनाग्निष्टोममाश्रयति। (सूत्र. 3.2.85 न्यासः on काशिका) 
+
+
+                                                                                       19. निर्णय nirṇaya (Determination, Conclusion)
+                                                                                       * Description: 
+                                                                                       1. Etymology: 
+                                                                                       2. Lexicon: 
+                                                                                       1. Terminologies Of Ayurveda:
+Nirṇayaḥ: Decisissive statements which establish a conclusion, settlement of a subject after detailed consideration of all relevant and related facts. 
+                                                                                          * Description: 
+                                                                                          1. Etymology: 
+                                                                                          2. Lexicon: 
+                                                                                          1. न्यायकोशः[2] - विमृश्य पक्षप्रतिपक्षाभ्यामर्थावधारणं निर्णयः (गौ. 1.1.41)। तदर्थश्च 
+                                                                                          * Definition: 
+                                                                                          1. निर्णयो नाम विचारितस्यार्थस्य व्यवस्थापनम् - CS
+                                                                                          * Concept:
+                                                                                          1. To draw a conclusion after considering the varying views.
+                                                                                          2. To establish own comprehensive view-point as a conclusion.  
+                                                                                          * Markers: ()
+                                                                                          1. इति सिद्धम्, उपसंहरति, उपसंहरन्, अत्र निर्णयः, इति भावः, अयं भावः, मन्मते, परे तु, 
+                                                                                          * Examples -
+                                                                                          1. एतस्मिंस् तु सत्यत एव वचनात् कृतयोरडभ्यासयोः तद्व्यवाये अपि सुट् कात् पूर्वः क्रियते इति सिद्धम् इष्टं भवति। (सूत्र. 6.1.136  काशिका) 
+                                                                                          2. ननु च यद् यत्र कृतं जातमपि तत् तत्र भवति, यच्च यत्र क्रीतं लब्धमपि तत् तत्रैव भवति, किमर्थं भेदेनोपादानं क्रियते? शब्दार्थस्य भिन्नत्वाद् वस्तुमात्रेण क्रीतं लब्धं भवति, शब्दार्थस्तु भिद्यत एव॥ (सूत्र. 4.3.38 पदमञ्जरी)
+उपसंहरति - शब्दार्थस्तुभिद्यत एवेति । (सूत्र. 4.3.38 पदमञ्जरी on काशिका)
+
+
+                                                                                             20. निर्देश nirdeśa (Mention in detail)
+                                                                                             * Description: 
+                                                                                             1. Etymology: 
+                                                                                             2. Lexicon: 
+                                                                                             1. Terminologies Of Ayurveda:
+Nirdeśaḥ: Statements which elaborate a theme briefly said with a detail of description.  
+                                                                                                * Definition: 
+                                                                                                1. निर्देशो नाम संख्ययोक्तस्य विवरणम् - CS
+                                                                                                2. निर्देशो नाम यच्छब्दमात्रेण निर्दिष्टानां स्वरूपविशेषप्रदर्शनाय पुनः कीर्तनं निर्देशः - TYV
+                                                                                                * Concept: 
+                                                                                                1. To provide a description of the formerly briefly mentioned topic, i.e. उद्देश.
+                                                                                                * Markers: ()
+                                                                                                1.  इति …, इत्येते
+                                                                                                * Examples -
+                                                                                                1.  तदिति वृद्धयूनोर्निर्देशः। (सूत्र. 1.2.65 काशिका) 
+                                                                                                2. घञः इति प्रकृतिनिर्देश (सूत्र. 4.2.58 काशिका) 
+                                                                                                3. त्यद्, तद्, यद्, एतद्, इदम्, अदस्, एक, द्वि, युष्मद्, अस्मद्, भवतु, किम् - सर्वादिः। (सूत्र. 1.1.27 काशिका) 
+                                                                                                4. स्वर्, अन्तर्, प्रातर् - एते अन्तोदात्ताः पठ्यन्ते (सूत्र. 1.1.37 काशिका) 
+
+
+                                                                                                21. निर्वचन nirvacana (Etymology, Etymological interpretation, derivation)
+                                                                                                * Description: 
+                                                                                                1. Etymology: 
+                                                                                                2. Lexicon: 
+                                                                                                1. Terminologies Of Ayurveda:
+Nirvacanaṃ: a specific description with such example which could be understood by experts only. 
+                                                                                                   * Definition: 
+                                                                                                   1. गुणतः शब्दनिष्पत्तिर्निर्वचनम् - KA
+                                                                                                   2. ततस्यान्निर्वचनं येन वाक्यस्यार्थः प्रदर्श्यते - TYV 
+                                                                                                   * Concept: (वृत्त्यर्थावबोधकं वाक्यं विग्रहः, व्युत्पत्तिश्च)
+                                                                                                   1. To prove the etymological interpretation or derivational information of a term. 
+                                                                                                   2. To clarify the exact root meaning of a word. 
+                                                                                                   * Markers: ()
+                                                                                                   1.  रूपम्, निर्वचनम्, व्युत्पत्तिः, निष्पन्नम्
+                                                                                                   * Examples -
+                                                                                                   1. 'वक्षे' इति वचेः तुमर्थे सेसेनसे... ३.४.९ इति सेप्रत्यये कुत्वे षत्वे च कृते रूपम् । 'एषे' इति इणः सेप्रत्यये गुणे षत्वे च कृते रूपम् । 
+                                                                                                   2. क्रत्वे॒ दक्षा॑य जी॒वसे॑ (ऋ० १०.५७.४)।
+'जीवसे' इति जीवेः असे प्रत्यये रूपम् । (सूत्र. 1.1.39 काशिका) 
+                                                                                                   3. अधोक् - इति दुहेः लङि तिपि शब्लुकि तिलोपे घत्व-भष्भाव-जश्त्व-चर्त्वेषु कृतेषु रूपम् । (सूत्र. 1.1.62 काशिका) 
+                                                                                                   4. विधीयते इति विधिः। पदानां विधिः पदविधिः। (सूत्र. 2.1.1 काशिका) 
+                                                                                                   5. सर्वशब्दः आदिर्येषां तानीमानि (सूत्र. 1.1.27 काशिका) 
+
+
+                                                                                                      22. नैकान्त naikānta (A variable rule)
+                                                                                                      * Description: 
+                                                                                                      1. Etymology: 
+                                                                                                      2. Lexicon: 
+                                                                                                      1. Terminologies Of Ayurveda:
+Anekāntaḥ:  statements which are not absolute or conclusive and vary from context to context.
+                                                                                                         * Definition: 
+                                                                                                         1. क्वचित्तथा क्वचिदन्यथाऽसावनेकान्तः - VDP 
+                                                                                                         * Concept:
+                                                                                                         1. To introduce a statement that must has exceptions. 
+                                                                                                         2. To state a rule that is sometimes not valid a statement. 
+                                                                                                         * Markers: ()
+                                                                                                         1.  बहुलम्, अनित्य, प्रायिक, 
+                                                                                                         * Examples - 
+                                                                                                         1. पूर्वेण नियमादप्राप्तः क्विप् प्रत्ययो विधीयते। 
+छन्दसि विषय उपपदान्तरेष्वपि हन्तेर्बहुलं क्विप् प्रत्ययो भवति। (सूत्र. 3.2.88 काशिका) 
+                                                                                                         2. छन्दसि विषये चतुर्थ्यर्थे षष्ठी विभक्तिर्भवति बहुलम्। (सूत्र. 2.3.62 काशिका) 
+                                                                                                         3. उपसर्गस्थान् निमित्तातुत्तरस्य नसो नकारस्य णकारादेशो भवति बहुलम्।(सूत्र. 8.4.28 काशिका) 
+                                                                                                         4. प्रायिकं तुल्ययोगे इति विशेषणम्। (सूत्र. 2.2.28 काशिका) 
+
+
+                                                                                                            23. पदार्थ padārtha (The meaning of a word, the thing spoken of)
+                                                                                                            * Description: 
+                                                                                                            1. Etymology: 
+                                                                                                            2. Lexicon: 
+                                                                                                            1. Terminologies Of Ayurveda:
+Padārthaḥ: 1. The meaning of a word or group of words; 2. Substance which exists has a nomenclature and is a subject of Knowledge. This whole universe is categorised in six padarthas. Ayurveda uses the term Karana (cause) for Padartha.  
+                                                                                                               * Definition: 
+                                                                                                               1. पदार्थो नाम पदस्य पदयोः पदानां वाऽर्थः पदार्थः - CS 
+                                                                                                               2. पदार्थो नाम पदेनार्थोऽवगम्यते - TYV 
+                                                                                                               * Concept:
+                                                                                                               1. To know the meaning denoted by the word. 
+                                                                                                               2. To denote the meaning of an aphoristic statement. 
+                                                                                                               * Markers: ()
+                                                                                                               1.  इत्यर्थः, अयमर्थः, तस्यार्थः, अस्यार्थः, पदार्थः, शब्दार्थः
+                                                                                                               * Examples -
+                                                                                                               1. दक्षिणा इमे गाथकाः - प्रवीणाः इत्यर्थः (सूत्र. 1.1.34 काशिका) 
+                                                                                                               2. उदाकुरुते। 
+सूचयति इत्यर्थः। (सूत्र. 1.3.32 काशिका) 
+
+
+                                                                                                                  24. पूर्वपक्ष pūrvapakṣa (The prima facie argument or view of a question)
+                                                                                                                  * Description: 
+                                                                                                                  1. Etymology: 
+                                                                                                                  2. Lexicon: 
+                                                                                                                  1. Terminologies Of Ayurveda:
+Pūrvapakṣaḥ: Statement which is in the form of an objection to the previous statement.  
+                                                                                                                     * Definition: 
+                                                                                                                     1. आक्षेपपूर्वकः प्रश्नः पूर्वपक्षः - SS 
+                                                                                                                     * Concept:
+                                                                                                                     1. To raise questions against the opponent (उत्तरपक्ष) in a dialogue between पूर्वपक्ष and उत्तरपक्ष. 
+                                                                                                                     2. To present the prima facie view of an argument which deserves to be denied or contradicted. 
+                                                                                                                     * Markers: ()
+                                                                                                                     1.  ननु, आक्षिपति, प्रश्नः, किम्, आक्षिपति, आक्षेपः, 
+                                                                                                                     * Examples -
+                                                                                                                     1. व्यक्तवाचां समुच्चारणं सहोच्चारणम्, तत्र वर्तमानाद् वदतेरात्मनेपदं भवति।
+ननु वद व्यक्तायां वाचि इत्येव पठ्यते, तत्र किं व्यक्तवाचाम् इति विशेषणेन? (सूत्र. 1.3.48 काशिका) 
+                                                                                                                     2.  मुखग्रहणं किम् ? अनुस्वारस्यैव हि स्यात् । नासिकाग्रहणं किम् ? कचटतपानां मा भूत् । (सूत्र. 1.1.8 काशिका)
+
+
+                                                                                                                        25. प्रत्युत्सार pratyutsāra (Supply of missing words)
+                                                                                                                        * Description: 
+                                                                                                                        1. Etymology: 
+                                                                                                                        2. Lexicon: 
+                                                                                                                        1. Terminologies Of Ayurveda: (not fitting here) 
+Pratyutsāraḥ: statements which deny a certain opinion and object to the other's views.  
+                                                                                                                           * Definition: 
+                                                                                                                           1. प्रत्युत्सारः पदाद्यन्तमध्यलोपो यथायथम् - TYV 
+                                                                                                                           * Concept: अनुवृत्ति? 
+                                                                                                                           1. To supply the ellipses or droppings of a statement. 
+                                                                                                                           * Markers: ()
+                                                                                                                           1.  अनुवर्तते, अनुवृत्तिः, अध्याहारः, अनुवर्तन्ते, निवृत्तम् 
+                                                                                                                           * Examples -
+                                                                                                                           1. पञ्चमी अनुवर्तते। (सूत्र. 2.3.34 काशिका) 
+                                                                                                                           2. इदमो मण्डूकप्लुतिन्यायेन अनुवृत्तिः। (सूत्र. 2.4.34 काशिका) 
+                                                                                                                           3. निष्ठा इति निवृत्तम् । (सूत्र. 1.2.23 काशिका) 
+
+
+                                                                                                                           26. प्रदेश pradeśa (Indication, A partial mention)
+                                                                                                                           * Description: 
+                                                                                                                           1. Etymology: 
+                                                                                                                           2. Lexicon: 
+                                                                                                                           1. Terminologies Of Ayurveda:
+Pradeśaḥ: Partial or brief description of a topic but not fully elaborated there, for risk of going out of context in view of vast detail and referred to other places in the text of details. 
+                                                                                                                              * Definition: 
+                                                                                                                              1. प्रदेशो नाम येषामर्थानामतिबहुत्वात् साकल्येनाभिधानस्य अशक्यत्वात् स्तोकमुच्यते - AH 
+                                                                                                                              * Concept: (प्रतीकशब्द?)
+                                                                                                                              1. To provide a thread in continuation of a discussion as an indication. 
+                                                                                                                              2. To provide an initial word of a string/list as an indication in order to start a discussion. 
+                                                                                                                              * Markers: ()
+                                                                                                                              1.  इति, इत्यादयः, आदयः, इत्यादि 
+                                                                                                                              * Examples -
+                                                                                                                              1. शाकल्यस्येति विभाषार्थम् । (सूत्र. 1.1.17 काशिका) 
+                                                                                                                              2. गुणप्रदेशा मिदेर्गुणः ७.३.८२ इत्येवमादयः (सूत्र. 1.1.2 काशिका) 
+                                                                                                                              3. तदाह — कृद्योमान्त इति । तदन्तमिति । (सूत्र. 1.1.39 बालमनोरमा) 
+                                                                                                                              4. मात्किमिति । 'अदस' इत्येव सूत्रमस्तु, माद्ग्रहणस्य किं प्रयोजनमिति प्रश्नः (सूत्र. 1.1.12 बालमनोरमा) 
+
+
+                                                                                                                              27. प्रयोजन prayojana (Purpose, aim, object)
+                                                                                                                              * Description: 
+                                                                                                                              1. Etymology: 
+                                                                                                                              2. Lexicon: 
+                                                                                                                              1. Terminologies Of Ayurveda:
+Prayojanaṃ: Statements which specifies the main idea, chief purpose of a particular science or method; Objective for which the actions are initiated or for which various measures are adopted.  
+                                                                                                                                 * Definition: 
+                                                                                                                                 1. प्रयोजनं नाम यत् सम्पादयितुं क्रिया ह्यारभ्यते तत्प्रयोजनम् - TYV 
+                                                                                                                                 * Concept:
+                                                                                                                                 1. To determine the aim of a work. 
+                                                                                                                                 2. To indicate the object/purpose of exertion. 
+                                                                                                                                 * Markers: ()
+                                                                                                                                 1.  अर्थ, प्रयोजन, तदर्थ, इत्येतदर्थ,  
+                                                                                                                                 * Examples - 
+                                                                                                                                 1. ककारो गुणवृद्धिप्रतिषेधार्थः। (सूत्र. 3.1.67) 
+                                                                                                                                 2. आल्लोप-उपधालोप-णिलोप-यण्-अयवायावादेशाः प्रयोजनम् (सूत्र. 1.1.59 काशिका) 
+                                                                                                                                 3. गुणशब्दः संज्ञात्वेन विधीयते प्रत्येकमदेङां वर्णानां सामान्येन तद्भावितानामतद्भावितानां च। 
+तपरकरणं त्विह सर्वार्थम्। 
+
+
+                                                                                                                                    28. प्रसङ्ग prasaṅga (Situation, Connected reason or argument)
+                                                                                                                                    * Description: 
+                                                                                                                                    1. Etymology: 
+                                                                                                                                    2. Lexicon: 
+                                                                                                                                    1. Terminologies Of Ayurveda: 
+Prasaṅgaḥ: Repetition of statements when another occasion demands. 
+                                                                                                                                       * Definition: 
+                                                                                                                                       1. प्रसङ्गो नाम यदप्राकरणिकस्यापि वस्तुनः किञ्चित्सम्बन्धेन यत् कीर्तनं स हि प्रसङ्गः - TYV 
+                                                                                                                                       * Concept:
+                                                                                                                                       1. To restate a topic alone with connected reasoning or argument. 
+                                                                                                                                       2. To understand the context better. 
+                                                                                                                                       * Markers: ()
+                                                                                                                                       1. प्रसङ्ग, प्रसङ्गे, स्थाने, विषये
+                                                                                                                                       * Examples -
+                                                                                                                                       1. छकारे परतः संहितायां विषये ह्रस्वस्य तुगागमो भवति। (सूत्र. 6.1.73 काशिका) 
+                                                                                                                                       2. यथा - दर्भाणां स्थाने शरैः प्रस्तरितव्यम् इति दर्भाणां प्रसङ्गे इति गम्यते, एवम् इहापि अस्तेः स्थाने प्रसङ्गे भूः भवति - भविता, भवितुम्.. (सूत्र. 1.1.49 काशिका) 
+                                                                                                                                       3. वृद्धिगुणौ स्वसंज्ञया शिष्यमाणाविक एव स्थाने वेदितव्यौ । (सूत्र. 1.1.3 काशिका) 
+                                                                                                                                       4. छन्दसि विषये विभाषा एकश्रुतिर्भवति। (सूत्र. 1.2.36 काशिका) 
+
+
+                                                                                                                                       29. योग yoga (Employment of words or sentences)
+                                                                                                                                       * Description: 
+                                                                                                                                       1. Etymology: 
+                                                                                                                                       2. Lexicon: 
+                                                                                                                                       1. Terminologies Of Ayurveda:
+Yogaḥ: Arrangement or orderly collection; arrangement of sentences by putting the different words and clauses in proper order so as to obtain the correct meaning. 
+                                                                                                                                          * Definition: 
+                                                                                                                                          1. योगो नाम योगः सम्बन्धः स च पदार्थयोर्वाक्यार्थयोर्वा - TYV
+                                                                                                                                          2. योगो नाम योजना व्यस्तानां पदानामेकीकरणम् - CS
+                                                                                                                                          * Concept:
+                                                                                                                                          1. To arrange the words to obtain a desired meaningful unit (sentence meaning). 
+                                                                                                                                          2. To bring about the words or sentences together in order to get a coherent relation between them. 
+                                                                                                                                          * Markers: ()
+                                                                                                                                          1.  अन्वयः, योजन, इत्यन्वय
+                                                                                                                                          * Examples -
+                                                                                                                                          1. संयोगान्तस्य पदस्य लोप इत्यन्वयः (सूत्र. 8.2.23 बालमनोरमा) 
+                                                                                                                                          2. गुणो वृद्धिरित्युच्चार्य यत्र गुणवृद्धि विधीयेते तत्र इक इति षष्ठन्तं पदमुपतिष्ठत इति योजना (सूत्र. 1.1.3 बालमनोरमा) 
+
+
+                                                                                                                                          30. वाक्यशेष vākyaśeṣa (Completing a sentence or statement)
+                                                                                                                                          * Description: 
+                                                                                                                                          1. Etymology: 
+                                                                                                                                          2. Lexicon: 
+                                                                                                                                          1. Terminologies Of Ayurveda:
+Vākyaśeṣaḥ: Supply of ellipsis; such statements wherein some word or words are found missing, which has to be supplied or supplemented appropriately to get the exact meaning of a sentence in that context.  
+                                                                                                                                             * Definition: 
+                                                                                                                                             1. येन वाक्यं समाप्यते स वाक्यशेषः - KA 
+                                                                                                                                             2. वाक्यशेषो नाम यस्मिन् वाक्ये एकदेशः शिष्यते व्याख्याकाले त्वनुच्यमानोऽप्यापतति स वाक्यशेषः - TYV 
+                                                                                                                                             * Concept:
+                                                                                                                                             1. To supply the ellipsis to obtain the complete sense of a sentence unit. 
+                                                                                                                                             2. To understand the omitted word and supply it after careful consideration. 
+                                                                                                                                             * Markers: () (अस्तिर्भवन्तीपरः… )
+                                                                                                                                             1. इति शेषः, अयं शेषः
+                                                                                                                                             * Examples -
+                                                                                                                                             1. अव्ययसंज्ञः स्या॑दिति शेषः । (सूत्र. 1.1.40 बालमनोरमा) 
+                                                                                                                                             2. 'उपतिष्ठते' इति शेषः । (सूत्र. 1.1.3 बालमनोरमा) 
+
+
+                                                                                                                                             31. विकल्प vikalpa (Option, Alternative)
+                                                                                                                                             * Description: 
+                                                                                                                                             1. Etymology: 
+                                                                                                                                             2. Lexicon: 
+                                                                                                                                             1. Terminologies Of Ayurveda:
+Vikalpanaṃ: Option; statement which does not fix a rule rigidly but gives option for a suitable variant.
+                                                                                                                                                * Definition: 
+                                                                                                                                                1. इदं वेदं वेति विकल्पः - KA 
+                                                                                                                                                2. विकल्पो नाम क्रमेण यौगपद्येन वा सम्भाविनां पक्षाणां कीर्तनम् - TYV
+                                                                                                                                                * Concept:
+                                                                                                                                                1. To introduce the statement of alternatives. 
+                                                                                                                                                * Markers: ()
+                                                                                                                                                1.  विभाषा, विकल्प्यते, वा, अन्यतरस्याम्, अथ वा, 
+                                                                                                                                                * Examples -
+                                                                                                                                                1. उपसर्गवियुक्तात् क्रमतेरात्मनेपदं वा भवति। क्रमते। क्रामति। (सूत्र. 1.3.43 काशिका) 
+                                                                                                                                                2. प्रथम, चरम, तय, अल्प, अर्ध, कतिपय, नेम - इत्येते जसि विभाषा सर्वनामसंज्ञा भवन्ति । प्रथमे, प्रथमाः चरमे, चरमाः द्वितये, द्वितयाः अल्पे, अल्पाः अर्धे, अर्धाः कतिपये, कतिपयाः नेमे, नेमाः । (सूत्र. 1.1.33 काशिका) 
+
+
+                                                                                                                                                32. विधान vidhāna (Placement or Arrangement of contents)
+                                                                                                                                                * Description: 
+                                                                                                                                                1. Etymology: 
+                                                                                                                                                2. Lexicon: 
+                                                                                                                                                1. Terminologies Of Ayurveda:
+Vidhānaṃ: Right interpretation; statements for proper arrangement of subject, views etc. in an orderly manner.
+                                                                                                                                                   * Definition: 
+                                                                                                                                                   1. शास्त्रस्य प्रकरणानुपूर्वी विधानम् - KA 
+                                                                                                                                                   2. विधानं नाम तन्त्रस्य कर्ता विशिष्टा या पदादिरचना कृता तद्विधानम् - TYV 
+                                                                                                                                                   * Concept: (arrangement of the अधिकरणs?) उद्देशक्रमः, कर्तुरिच्छा एव कारणम् 
+                                                                                                                                                   1. To look at the whole topic with an inherent order at a glance. 
+                                                                                                                                                   2. To know the total number of topics discussed in a work alone with their mutual connection and the serial order. 
+                                                                                                                                                   * Markers: ()
+                                                                                                                                                   1.  
+                                                                                                                                                   * Examples -
+                                                                                                                                                   1. After cognition of a whole work, the reader is given an overview of all topics and sub-topics, their interrelations, and the order of enumeration.
+                                                                                                                                                   2.   
+
+                                                                                                                                                      33. विपर्यय viparyaya (Contrary, inversion)
+                                                                                                                                                      * Description: 
+                                                                                                                                                      1. Etymology: 
+                                                                                                                                                      2. Lexicon: 
+                                                                                                                                                      1. Terminologies Of Ayurveda:
+Viparyayaḥ: when exceptionary example is given in an already existing exception. 
+                                                                                                                                                         * Definition: 
+                                                                                                                                                         1. विपर्ययो नामोक्तस्यान्यथाभावो विपर्ययः - TYV
+                                                                                                                                                         2. उक्तार्थवैपरीत्येन लक्षणं स्यात् विपर्ययः - TYV 
+                                                                                                                                                         * Concept:
+                                                                                                                                                         1. To point out a contrary view. 
+                                                                                                                                                         2. To prove a contrast meaning as a valid meaning. 
+                                                                                                                                                         * Markers: ()
+                                                                                                                                                         1. यदि-न, अन्यथा, न भवति, असति भवति, वर्जयित्वा, नञ्-समास 
+                                                                                                                                                         * Examples -
+                                                                                                                                                         1. पदान्ताट् टवर्गादुत्तरस्य स्तोः ष्टुत्वं न भवति नाम् इत्येतद् वर्जयित्वा। (सूत्र. 8.4.42 काशिका) 
+                                                                                                                                                         2.                                                                                                                                                          1. सूत्र. (2.2.15) - 
+कर्त्रर्थतृजकाभ्यां षष्ठ्या न समासः । अपां स्रष्टा । वज्रस्य भर्ता । (कौमुदी) 
+कर्तृग्रहणं षष्ठीविशेषणम्। कर्तरि या षष्ठी सा तृचा अकेन च सह न समस्यते। भवतः शायिका। (काशिका) 
+                                                                                                                                                         2. सूत्र. (2.2.16) - 
+कर्तरि षष्ठ्या अकेन न समासः । भवतः शायिका । (कौमुदी) 
+कर्तरि च यौ तृजकौ ताभ्यां सह षष्ठी न समस्यते। सामर्थ्यादकस्य विशेषणार्थं कर्तृग्रहणम्, इतरत्र व्यभिचाराभावात्। अपां स्रष्टा। (काशिका) 
+
+                                                                                                                                                            3. आमन्त्रितं पूर्वमविद्यमानवद् भवति, तस्मिन् सति यत्कार्यं तन्न भवति, असति यत् तद् भवति। (सूत्र. 8.1.72  काशिका)
+
+
+                                                                                                                                                            34. व्याख्यान vyākhyāna (Explanatory exposition, emphasis)
+                                                                                                                                                            * Description: 
+                                                                                                                                                            1. Etymology: 
+                                                                                                                                                            2. Lexicon: 
+                                                                                                                                                            1. Terminologies Of Ayurveda:
+Vyākhyānaṃ: Explanation; statements which elaborate a subject matter in detailed.  
+                                                                                                                                                               * Definition: 
+                                                                                                                                                               1. व्याख्यानं नाम संक्षेपेणोक्तस्यार्थस्य विस्तरेणाख्यानं व्याख्यानम्। अथवा स्फुटैः शब्दैरनभिहितं गुरुपारम्पर्यक्रमागतम् - TYV 
+                                                                                                                                                               2. ननु चोक्तम् - न केवलानि चर्चापदानि व्याख्यानम् - वृद्धिः आद् ऐजिति। किं तर्हि। उदाहरणं प्रत्युदाहरणं वाक्याध्याहार इत्येतत्समुदितं व्याख्यानं भवति। - महाभाष्यम् (वार्तिक. - लक्ष्यलक्षणे व्याकरणम्) 
+                                                                                                                                                               3. पदच्छेदः पदार्थोक्तिर्विग्रहो वाक्ययोजना। 
+आक्षेपोऽथ समाधानं व्याख्यानं पञ्चलक्षणम्।। - SP 
+                                                                                                                                                                  * Concept:
+                                                                                                                                                                  1. To enable the reader to know the details, all must know aspects of a topic. 
+                                                                                                                                                                  * Markers: ()
+                                                                                                                                                                  1.  ...व्याख्या, …भाष्ये, …वृत्तौ, , 
+                                                                                                                                                                  * Examples -
+                                                                                                                                                                  1. वृद्धिशब्दः संज्ञात्वेन विधीयते, प्रत्येकमादैचां वर्णानां सामान्येन तद्भावितानामतद्भावितानां च । तपरकरणमैजर्थं तादपि परस्तपर इति, खट्वैडकादिषु त्रिमात्रचतुर्मात्रप्रसङ्गनिवृत्तये । आश्वलायनः, ऐतिकायनः ; औपगवः, औपमन्यवः ; शालीयः, मालीयः । वृद्धिप्रदेशाः सिचि वृद्धिः परस्मैपदेषु ७.२.१ इत्येवमादयः ॥ (सूत्र. 1.1.1 काशिका) 
+                                                                                                                                                                  2. तथा च भाष्ये स्वरितयण्ग्रहणम् इदं प्रत्याख्यायते। (सूत्र. 8.2.4 काशिका) 
+Here, the word भाष्य refers to भाष्यव्याख्यान of the sutra 8.2.4 
+                                                                                                                                                                  3. यथा तु भाष्ये तथा न एतदिष्यते इति लक्ष्यते। (सूत्र. 7.1.12 काशिका) 
+(Here, the word भाष्य refers to भाष्यव्याख्यान of the sutra 7.1.12)
+
+
+                                                                                                                                                                     35. संशय saṃśaya (Doubt, irresolution, indecision)
+                                                                                                                                                                     * Description: 
+                                                                                                                                                                     1. Etymology: 
+                                                                                                                                                                     2. Lexicon: 
+                                                                                                                                                                     1. Terminologies Of Ayurveda:
+Saṃśayaḥ: indefinite statements which leave doubt as to the final and correct opinion.  
+                                                                                                                                                                        * Definition: 
+                                                                                                                                                                        1. संशयो नाम विरुद्धानां पक्षाणामनिश्चयः संशयः - 
+                                                                                                                                                                        * Concept:
+                                                                                                                                                                        1. To show the doubt arising from the two mutually opposite views. 
+                                                                                                                                                                        2. To express uncertainty about a topic. 
+                                                                                                                                                                        * Markers: ()
+                                                                                                                                                                        1.  संदेहः, संशयः, आशङ्का, शङ्का, शङ्कते,
+                                                                                                                                                                        * Examples -
+                                                                                                                                                                        1. अधिकारपरिमाणापरिग्रहे हि सति ढो ढे लोपः ८.३.१३ इत्यत्रापि पूर्वस्य अनुनासिकः आशङ्क्येत। (सूत्र. 8.3.2 काशिका) 
+                                                                                                                                                                        2. तत्र वावचनं विस्पष्टार्थम्, एषा हि कस्यचिदाशङ्का स्यात् (सूत्र. 7.3.70 काशिका) 
+                                                                                                                                                                        3. अचि पूर्वस्य अचि परस्येति संदेहः। तिङि्ङ्तङ इति अतिङः पूर्वस्य अतिङः परस्येति सन्देहः। (सूत्र. 1.1.63 महाभाष्यम्) 
+
+
+                                                                                                                                                                        36. समुच्चय samuccaya (Collection, combination, multitude)
+                                                                                                                                                                        * Description: 
+                                                                                                                                                                        1. Etymology: 
+                                                                                                                                                                        2. Lexicon: 
+                                                                                                                                                                        1. Terminologies Of Ayurveda:
+Samuccayaḥ: words, sentences or paragraphs where in a multitude of things possessing some common property are grouped together and enumerated.
+                                                                                                                                                                           * Definition: 
+                                                                                                                                                                           1. समुच्चयो नाम यदिदं चेदं चेति कृत्वा विधीयते - CS 
+                                                                                                                                                                           2. समुच्चिनोति यद्वाक्ये बहून् स हि समुच्चयः - TY 
+                                                                                                                                                                           * Concept:
+                                                                                                                                                                           1. To demonstrate to the readers how several meanings are integrated into a single sentence. 
+                                                                                                                                                                           * Markers: ()
+                                                                                                                                                                           1. च, अपि च, किञ्च, अथ च, वा
+                                                                                                                                                                           * Examples -
+                                                                                                                                                                           1. वृद्धिशब्दः संज्ञात्वेन विधीयते, प्रत्येकमादैचां वर्णानां सामान्येन तद्भावितानामतद्भावितानां च । (सूत्र. 1.1.1 काशिका) 
+                                                                                                                                                                           2. शंसिदुहिगुहिभ्यो वेति वक्तव्यम्। (सूत्र. 3.1.109 काशिका) 
+                                                                                                                                                                           3. कुगतिप्रादयः समर्थेन शब्दान्तरेण सह नित्यं समस्यन्ते, 
+तत्पुरुषश्च समासो भवति। (सूत्र. 2.2.18 काशिका) 
+                                                                                                                                                                           4. उञ इत्यनुवर्तते, इतौ शाकल्यस्य प्रगृह्यमिति च । (सूत्र. 1.1.17 बालमनोरमा) 
+
+
+                                                                                                                                                                              37. सम्भव sambhava (Possibility, compatibility)
+                                                                                                                                                                              * Description: 
+                                                                                                                                                                              1. Etymology: 
+                                                                                                                                                                              2. Lexicon: 
+                                                                                                                                                                              1. Terminologies Of Ayurveda:
+Sambhavaḥ: 1. Possibility ; feasibility. 2. Source: Something from which another thing originates 
+                                                                                                                                                                                 * Definition: 
+                                                                                                                                                                                 1. सम्भवो नाम यद्यस्मिन्नुपपद्यते स तस्य सम्भवः - CS 
+                                                                                                                                                                                 * Concept:
+                                                                                                                                                                                 1. To facilitate the mention of the possibility.
+                                                                                                                                                                                 * Markers: ()
+                                                                                                                                                                                 1. सम्भवः, सम्भाव्यते, सम्भवति, सम्भावना, स्यात् (लिङ् सम्भावनायाम्)
+                                                                                                                                                                                 * Examples -
+                                                                                                                                                                                 1. अपि सिञ्चेन् मूलकसहस्रम्। अपि स्तुयाद् राजानम्। (सूत्र. 1.4.96 काशिका) 
+                                                                                                                                                                                 2. तत्र वावचनं विस्पष्टार्थम्, एषा हि कस्यचिदाशङ्का स्यात् (सूत्र. 7.3.70 काशिका) 
+                                                                                                                                                                                 3. सम्भावयामि भुञ्जीत भवान्, सम्भावयामि भोक्ष्यते भवान्। (सूत्र. 3.3.155 काशिका) 
+        
+                                                                                                                                                                                 38. स्वसंज्ञा svasaṃjñā (A technical name, a terminological term)
+                                                                                                                                                                                 * Description: 
+                                                                                                                                                                                 1. Etymology: 
+                                                                                                                                                                                 2. Lexicon: 
+                                                                                                                                                                                 1. Terminologies Of Ayurveda:
+Svasaṃjñā: Technical Terminology; Jargon; Technical nomenclature; the meaning of certain words which are peculiar to any science wherein they are used in a different sense other than their usual popular meaning. 
+                                                                                                                                                                                    * Definition: 
+                                                                                                                                                                                    1. स्वसंज्ञा नाम या तन्त्रकारैर्व्यवहारार्थं संज्ञा क्रियते - CS 
+                                                                                                                                                                                    * Concept:
+                                                                                                                                                                                    1. To know a technical term used in a specific sense in a specific discipline. 
+                                                                                                                                                                                    2. To grasp coined for a certain purpose and unknown to other disciplines. 
+                                                                                                                                                                                    * Markers: ()
+                                                                                                                                                                                    1. संज्ञा, ..संज्ञ, 
+                                                                                                                                                                                    * Examples -
+                                                                                                                                                                                    1. भू इत्येवमादयः शब्दाः क्रियावचना धातुसंज्ञका भवन्ति। 
+धातुशब्दः पूर्वाचार्यसंज्ञा। (सूत्र. 1.3.1 कासिका) 
+                                                                                                                                                                                    2. अचां सन्निविष्टानाम् योऽन्त्योऽच् तदादि शब्दरूपं टिसंज्ञं भवति । (सूत्र. 1.1.64 काशिका) 
+                                                                                                                                                                                    3. दारूपाश्चत्वारो धातवः, धारूपौ च द्वौ दाब्दैपौ वर्जयित्वा घुसंज्ञका भवन्ति । (सूत्र. 1.1.20 काशिका) 
+        
+                                                                                                                                                                                       39. हेत्वर्थ hetvartha (Reason, Statement of cause, for, because)
+                                                                                                                                                                                       * Description: 
+                                                                                                                                                                                       1. Etymology: 
+                                                                                                                                                                                       2. Lexicon: 
+                                                                                                                                                                                       1. Terminologies Of Ayurveda:
+Hetvarthaḥ: Extension of arguments; application of knowledge of one phenomenon happening elsewhere or the extension of a principle enunciated at one place to many other places.  
+                                                                                                                                                                                          * Definition: 
+                                                                                                                                                                                          1. हेत्वर्थो हेतुनैव स्यात् तत्तदर्थप्रकाशनम् - TYV 
+                                                                                                                                                                                          * Concept:
+                                                                                                                                                                                          1. To find out the cause of something. 
+                                                                                                                                                                                          * Markers: ()
+                                                                                                                                                                                          1. तस्मात्, अनेन, अस्मात्, अनेन कारणेन, यतो हि, हि, अत एव, अतः, कारणात्, अस्मात् कारणात्, हेतोः, इत्यनेन
+                                                                                                                                                                                          * Examples -
+                                                                                                                                                                                          1. ग्रहादीनां कित्त्वात् सम्प्रसारणं भवति (सूत्र. 1.2.8 काशिका) 
+                                                                                                                                                                                          2. तस्मात् स्वरितात् परेषामनुदात्तानां गङ्गेप्रभृतीनाम् एकश्रुतिर्भवति। (सूत्र. 1.2.39 काशिका) 
+                                                                                                                                                                                          3.  तस्मात् सामान्येन विशेषणम् यं प्रति कोपः इति । (सूत्र. 1.4.37 काशिका) 
+
+
+                                                                                                                                                                                          40. प्रतिप्रश्न pratipraśna (Counter-question)
+                                                                                                                                                                                          * Description: 
+                                                                                                                                                                                          1. Etymology: 
+                                                                                                                                                                                          2. Lexicon: 
+                                                                                                                                                                                          1. Terminologies Of Ayurveda: 
+: 
+                                                                                                                                                                                             * Definition: 
+                                                                                                                                                                                             1. .... - TYV 
+                                                                                                                                                                                             * Concept:
+                                                                                                                                                                                             1. A counter-question raised within an argumentative flow. 
+                                                                                                                                                                                             2. A counter-question raised within an argumentative flow
+                                                                                                                                                                                             * Markers: ()
+                                                                                                                                                                                             1. ननु, किमुत, वा, पुनः आक्षिपति, प्रतिप्रश्नः, किम्, पुनराक्षेपः
+                                                                                                                                                                                             * Examples -
+                                                                                                                                                                                             1. नक्षत्र इति किम्? तिष्यश्च माणवकः पुनर्वसू माणवकौ तिष्यपुनर्वसवो माणवकाः।
+ननु च प्रकृतमेव नक्षत्रग्रहणं किमर्थं पुनरुच्यते? पर्यायाणामपि यथा स्यात्। (सूत्र. 1.2.63 काशिका) 
+
+
+________________
+                                                                                                                                                                                                2. A list of abbreviations used in this work
+
+
+
+
+
+
+                                                                                                                                                                                                * CS        चरकसंहिता
+                                                                                                                                                                                                * SS        सुश्रुतसंहिता
+                                                                                                                                                                                                * KA        कौटिल्य-अर्थशास्त्र
+                                                                                                                                                                                                * TYV        तन्त्रयुक्तिविचारः
+                                                                                                                                                                                                * AH        अष्टाङ्गहृदयम्
+                                                                                                                                                                                                * VP        विष्णुधर्मोत्तरपुराणम्
+                                                                                                                                                                                                * TYH        तन्त्रयुक्तिः
+                                                                                                                                                                                                * SP        सर्वतन्त्रसिद्धान्तपदार्थलक्षणसंग्रहः 
+
+
+                                                                                                                                                                                                * PA        पाणिनीय-अष्टाध्यायी        
+                                                                                                                                                                                                * VP        वाक्यपदीयम्
+                                                                                                                                                                                                * MB        महाभाष्यम्
+
+
+                                                                                                                                                                                                * TY        तन्त्रयुक्ति
+                                                                                                                                                                                                * अतिक्रान्तावेक्षणम् 
+
+
+
+
+Online websites and tools used for 
+                                                                                                                                                                                                1. https://sanskritkosha.com/
+                                                                                                                                                                                                2. https://ashtadhyayi.com/
+                                                                                                                                                                                                3. http://127.0.0.1:8080/admin (rstWeb - tool for)
+
+
+(dictionaries) 
+                                                                                                                                                                                                1. K V abhyankar
+                                                                                                                                                                                                2. Nyaya kosha
+                                                                                                                                                                                                3. TERMINOLOGIES OF AYURVEDA
+
+
+
+
+________________
+[1] WHO-APW PROJECT
+STANDARDIZATION OF NON-CLINICAL
+TERMINOLOGIES OF AYURVEDA
+(Drafting of Terms in a Standard Template) - pp.65
+[2] पृ-433
